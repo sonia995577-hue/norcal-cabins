@@ -1,0 +1,1863 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="assets/vote.css">
+<title>The Sea Ranch Lodge 全 25 种房型与真实 View 大图百科</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFFFFF;
+  --surface:#FFFFFF;
+  --surface-2:#F7F5F0;
+  --surface-pass:#FBF9F5;
+  --surface-amber:#FFF8EE;
+  --line-amber:#F2DEC3;
+  --ink:#1F1D1A;
+  --ink-2:#57534E;
+  --ink-3:#8F8982;
+  --line:rgba(31,29,26,.09);
+  --line-strong:rgba(31,29,26,.16);
+  --accent:#FF385C;
+  --accent-soft:#FFF1F3;
+  --ok:#15803D;
+  --ok-bg:#ECFDF3;
+  --warn:#B45309;
+  --warn-bg:#FFF7ED;
+  --ocean:#0369A1;
+  --ocean-bg:#F0F9FF;
+  --teal:#0F766E;
+  --teal-bg:#F0FDFA;
+  --font:"Inter",-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box}
+html,body{
+  margin:0;padding:0;background:var(--bg);color:var(--ink);
+  font-family:var(--font);font-size:14px;line-height:1.55;
+  color-scheme:light only;-webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+
+.wrap{max-width:1280px;margin:0 auto;padding:28px 28px 80px}
+
+/* Header */
+.top-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.eyebrow{font-size:11.5px;font-weight:750;letter-spacing:.08em;color:var(--teal);text-transform:uppercase}
+.nav-links{display:inline-flex;gap:8px}
+.nav-pill{
+  padding:6px 13px;border-radius:999px;background:var(--surface-2);color:var(--ink);
+  font-size:12.5px;font-weight:700;border:1px solid var(--line);transition:background .15s;
+}
+.nav-pill:hover{background:#ECE8DF}
+
+h1{
+  margin:0 0 8px;font-size:30px;font-weight:850;letter-spacing:-.025em;line-height:1.18;
+}
+.lead{margin:0 0 20px;font-size:15px;color:var(--ink-2);max-width:940px}
+
+/* Hero Property Context Strip (2 real 1920x1080 Lodge shots + live Dec 12-14 verdict) */
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr 1fr;gap:18px;margin-bottom:24px;
+}
+.hero-photos{display:grid;grid-template-columns:1.25fr 1fr;gap:10px}
+.hero-pcard{
+  position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);
+  background:var(--surface-2);cursor:pointer;min-height:230px;
+}
+.hero-pcard img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-pcard span{
+  position:absolute;left:10px;bottom:10px;background:rgba(31,29,26,.8);color:#fff;
+  font-size:11.5px;font-weight:650;padding:4px 10px;border-radius:999px;
+}
+
+.verdict-card{
+  background:var(--surface-pass);border:1px solid #E8E4DC;border-radius:20px;
+  padding:18px 20px;display:flex;flex-direction:column;justify-content:space-between;gap:12px;
+}
+.vc-head{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding-bottom:10px;border-bottom:1px dashed #DED8CC;
+}
+.vc-head b{font-size:15px;font-weight:800;color:var(--ink)}
+.vc-tag{background:var(--accent-soft);color:var(--accent);font-size:11.5px;font-weight:800;padding:3px 10px;border-radius:999px}
+.vc-list{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:7px;font-size:13.5px;color:var(--ink-2)}
+.vc-list strong{color:var(--ink)}
+.vc-foot{
+  background:var(--surface-amber);border:1px solid var(--line-amber);border-radius:12px;
+  padding:9px 12px;font-size:12.5px;color:#6B3A0E;
+}
+
+/* Comparison Matrix Table */
+.matrix-card{
+  background:#FFFFFF;border:1px solid var(--line);border-radius:20px;
+  padding:18px 20px;margin-bottom:24px;overflow-x:auto;
+}
+.matrix-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:12px;flex-wrap:wrap}
+.matrix-head h2{margin:0;font-size:18px;font-weight:800}
+.matrix-head span{font-size:12.5px;color:var(--ink-3)}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{
+  text-align:left;padding:9px 10px;font-size:12px;font-weight:750;color:var(--ink-3);
+  border-bottom:1px solid var(--line-strong);white-space:nowrap;
+}
+td{padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+tbody tr:hover{background:var(--surface-pass)}
+.t-sub{font-size:11.5px;color:var(--ink-3);margin-top:2px}
+.ok-txt{color:var(--ok);font-weight:800}
+.muted{color:var(--ink-3)}
+
+/* Sticky Filter Bar */
+.filter-bar{
+  position:sticky;top:0;z-index:30;
+  background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);
+  padding:12px 0;margin-bottom:20px;
+  display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
+}
+.tabs{display:flex;gap:7px;flex-wrap:wrap}
+.f-btn{
+  border:1px solid var(--line-strong);background:#FFFFFF;color:var(--ink-2);
+  border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;cursor:pointer;
+  transition:background .15s,color .15s,border-color .15s;
+}
+.f-btn:hover{background:var(--surface-2);color:var(--ink)}
+.f-btn.active{background:var(--ink);color:#FFFFFF;border-color:var(--ink)}
+.f-btn.hot.active{background:var(--accent);border-color:var(--accent)}
+.count-lbl{font-size:13px;color:var(--ink-3);font-weight:650}
+.count-lbl b{color:var(--ink)}
+
+.sec-hdr{
+  margin:28px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);
+  display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;
+}
+.sec-hdr h2{margin:0;font-size:21px;font-weight:850;letter-spacing:-.02em}
+.sec-hdr span{font-size:13px;color:var(--ink-2)}
+
+/* Architectural Room Cards */
+.cards-stack{display:flex;flex-direction:column;gap:20px}
+.room-card{
+  display:grid;grid-template-columns:1.18fr 1fr;gap:22px;
+  background:#FFFFFF;border:1px solid var(--line);border-radius:22px;
+  padding:18px;box-shadow:0 6px 22px rgba(31,29,26,.045);
+  transition:border-color .18s;
+}
+.room-card.is-highlight{border-color:rgba(255,56,92,.35);box-shadow:0 10px 28px rgba(255,56,92,.07)}
+.room-card[hidden]{display:none!important}
+
+/* Gallery Column */
+.gal-col{display:flex;flex-direction:column;gap:8px;min-width:0}
+.hero-stage{
+  position:relative;border-radius:16px;overflow:hidden;
+  aspect-ratio:16/10.5;background:var(--surface-2);cursor:zoom-in;
+  border:1px solid var(--line);
+}
+.hero-img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s var(--ease)}
+.hero-stage:hover .hero-img{transform:scale(1.018)}
+.zoom-hint{
+  position:absolute;top:10px;right:10px;
+  background:rgba(31,29,26,.78);color:#FFFFFF;
+  font-size:11.5px;font-weight:700;padding:4px 10px;border-radius:999px;
+}
+.hero-cap{
+  position:absolute;left:10px;right:10px;bottom:10px;
+  background:rgba(31,29,26,.78);color:#FFFFFF;
+  font-size:12px;font-weight:600;padding:5px 11px;border-radius:10px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.th-strip{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:6px;
+}
+.th-btn{
+  border:2px solid transparent;border-radius:10px;padding:0;overflow:hidden;
+  background:var(--surface-2);aspect-ratio:4/3;cursor:pointer;opacity:.76;
+  transition:opacity .15s,border-color .15s,transform .14s;
+}
+.th-btn:hover{opacity:1}
+.th-btn.active{opacity:1;border-color:var(--ink)}
+.th-btn img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* Info Column */
+.info-col{display:flex;flex-direction:column;gap:10px;min-width:0}
+.card-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.tier-pill{font-size:11.5px;font-weight:800;padding:3px 10px;border-radius:999px}
+.tier-pill.lodge{background:var(--ocean-bg);color:var(--ocean)}
+.tier-pill.home{background:var(--surface-2);color:var(--ink-2)}
+.tier-pill.open-now{background:var(--accent);color:#FFFFFF}
+.code-tag{font-size:11.5px;font-weight:700;color:var(--ink-3)}
+.info-col h3{margin:0;font-size:21px;font-weight:850;letter-spacing:-.02em;line-height:1.25}
+.arch-line{font-size:12.5px;font-weight:650;color:var(--teal);margin-top:-4px}
+
+.rate-row{display:flex;flex-wrap:wrap;gap:6px}
+.rp{font-size:12px;font-weight:750;padding:3px 10px;border-radius:999px}
+.rp.open{background:var(--ok-bg);color:var(--ok);border:1px solid rgba(21,128,61,.2)}
+.rp.ok{background:var(--teal-bg);color:var(--teal)}
+.rp.sold{background:#F3F2EE;color:var(--ink-3);text-decoration:line-through}
+.rp.ref{background:var(--surface-2);color:var(--ink-2)}
+
+.view-box{
+  background:var(--surface-pass);border:1px solid #E8E4DC;border-radius:14px;
+  padding:11px 14px;
+}
+.vb-head{font-size:12.5px;font-weight:800;color:var(--ocean);margin-bottom:3px}
+.view-box p{margin:0;font-size:13px;color:var(--ink-2);line-height:1.52}
+
+.spec-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;
+  padding:10px 13px;background:#FFFFFF;border:1px solid var(--line);border-radius:14px;
+}
+.spec-grid .wide{grid-column:1 / -1}
+.spec-grid span{display:block;font-size:11px;font-weight:700;color:var(--ink-3)}
+.spec-grid b{display:block;font-size:13px;font-weight:680;color:var(--ink)}
+
+.desc-p{margin:0;font-size:13px;color:var(--ink-2)}
+.desc-p b{color:var(--ink)}
+.caveat-box{
+  background:var(--surface-amber);border:1px solid var(--line-amber);border-radius:12px;
+  padding:9px 13px;font-size:12.5px;color:#6B3A0E;line-height:1.5;
+}
+.caveat-box b{color:#92400E}
+
+.card-cta{display:flex;gap:8px;margin-top:auto;padding-top:4px;flex-wrap:wrap}
+.btn-pri{
+  background:var(--ink);color:#FFFFFF;border-radius:12px;padding:9px 16px;
+  font-size:13px;font-weight:750;transition:background .15s;
+}
+.btn-pri:hover{background:#34312C}
+.btn-sec{
+  background:var(--surface-2);color:var(--ink);border:1px solid var(--line-strong);
+  border-radius:12px;padding:9px 14px;font-size:13px;font-weight:700;
+}
+.btn-sec:hover{background:#EAE6DD}
+.btn-elim{
+  border:1px solid var(--line-strong);background:#FFFFFF;color:var(--ink-3);
+  border-radius:12px;padding:9px 13px;font-size:12.5px;font-weight:700;cursor:pointer;
+  margin-left:auto;transition:all .15s;
+}
+.btn-elim:hover{background:#FFF1F3;color:#E11D48;border-color:rgba(225,29,72,.3)}
+
+/* Pure-White Editorial Immersive One-by-One Showcase Overlay */
+.imm-launch{
+  border:0;background:var(--ink);color:#FFFFFF;border-radius:999px;
+  padding:8px 16px;font-size:13px;font-weight:750;cursor:pointer;
+  display:inline-flex;align-items:center;gap:6px;transition:background .15s;
+}
+.imm-launch:hover{background:#34312C}
+.imm-ov{
+  position:fixed;inset:0;z-index:900;background:#FFFFFF;
+  display:flex;flex-direction:column;width:100vw;height:100vh;overflow:hidden;
+}
+.imm-ov[hidden]{display:none!important}
+.imm-top{
+  position:relative;height:56px;padding:0 28px;flex-shrink:0;
+  border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;
+}
+.imm-prog{position:absolute;left:0;bottom:-1px;height:2px;background:var(--accent);transition:width .25s var(--ease)}
+.imm-body{
+  flex:1;min-height:0;display:grid;grid-template-columns:1.38fr 1fr;gap:28px;
+  padding:22px 28px;overflow:hidden;
+}
+.imm-left{display:flex;flex-direction:column;gap:12px;min-width:0;min-height:0}
+.imm-stage{
+  position:relative;flex:1;min-height:0;border-radius:20px;overflow:hidden;
+  background:var(--surface-2);border:1px solid var(--line);
+}
+.imm-stage img{width:100%;height:100%;object-fit:cover;display:block;cursor:zoom-in}
+.imm-stage.contain img{object-fit:contain;background:#FAF8F4}
+.imm-arr{
+  position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;
+  border:1px solid rgba(31,29,26,.1);background:rgba(255,255,255,.94);color:var(--ink);
+  font-size:20px;font-weight:700;cursor:pointer;display:grid;place-items:center;
+  box-shadow:0 6px 20px rgba(31,29,26,.14);
+}
+.imm-arr.prev{left:14px}
+.imm-arr.next{right:14px}
+.imm-cap{
+  position:absolute;left:14px;right:14px;bottom:14px;
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  background:rgba(31,29,26,.8);color:#FFFFFF;padding:7px 14px;border-radius:12px;font-size:12.5px;font-weight:600;
+}
+.imm-zbtn{
+  position:absolute;top:14px;right:14px;border:0;background:rgba(31,29,26,.8);color:#FFFFFF;
+  border-radius:999px;padding:5px 12px;font-size:12px;font-weight:700;cursor:pointer;
+}
+.imm-thumbs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;height:68px;flex-shrink:0}
+.imm-thumbs::-webkit-scrollbar{display:none}
+.imm-th{
+  flex:0 0 98px;height:68px;border-radius:11px;overflow:hidden;padding:0;
+  border:2px solid transparent;background:var(--surface-2);cursor:pointer;opacity:.68;
+}
+.imm-th.active{opacity:1;border-color:var(--ink)}
+.imm-th img{width:100%;height:100%;object-fit:cover;display:block}
+.imm-right{
+  display:flex;flex-direction:column;min-width:0;min-height:0;
+  border-left:1px solid var(--line);padding-left:26px;
+}
+.imm-scroll{flex:1;overflow-y:auto;padding-right:6px;display:flex;flex-direction:column;gap:11px}
+.imm-dock{
+  flex-shrink:0;padding-top:14px;margin-top:10px;border-top:1px solid var(--line);
+  display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
+}
+.imm-nav-btn{
+  border:1px solid var(--line-strong);background:#FFFFFF;color:var(--ink);
+  border-radius:12px;padding:9px 14px;font-size:13px;font-weight:750;cursor:pointer;
+}
+.imm-nav-btn:hover{background:var(--surface-2)}
+.imm-nav-btn:disabled{opacity:.35;cursor:not-allowed}
+@media (max-width: 960px){
+  .imm-body{grid-template-columns:1fr;overflow-y:auto}
+  .imm-right{border-left:0;padding-left:0}
+  .imm-stage{min-height:280px}
+}
+
+/* Weekend Bonus Strip */
+.bonus-strip{
+  margin-top:32px;background:var(--surface-pass);border:1px solid #E8E4DC;
+  border-radius:20px;padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+}
+
+/* Fullscreen 2048px Lightbox */
+.lb-bg{
+  position:fixed;inset:0;z-index:999;background:rgba(20,19,17,.92);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:24px;
+}
+.lb-bg[hidden]{display:none!important}
+.lb-stage{position:relative;max-width:92vw;max-height:82vh;display:flex;align-items:center;justify-content:center}
+.lb-stage img{max-width:92vw;max-height:80vh;object-fit:contain;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.lb-cap{margin-top:12px;color:#FFFFFF;font-size:14px;font-weight:600;text-align:center}
+.lb-btn{
+  position:fixed;background:rgba(255,255,255,.16);color:#FFFFFF;border:1px solid rgba(255,255,255,.26);
+  width:44px;height:44px;border-radius:50%;font-size:20px;font-weight:700;cursor:pointer;
+  display:grid;place-items:center;
+}
+.lb-btn:hover{background:rgba(255,255,255,.3)}
+.lb-close{top:18px;right:20px;font-size:16px}
+.lb-prev{left:18px;top:50%;transform:translateY(-50%)}
+.lb-next{right:18px;top:50%;transform:translateY(-50%)}
+
+@media (max-width: 960px){
+  .hero-grid,.room-card{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="top-nav">
+    <span class="eyebrow">THE SEA RANCH LODGE · 官方全 25 套房型与实拍 View 深度拆解</span>
+    <div class="nav-links">
+      <button type="button" class="nv-hdr-btn" id="nvUserBtn">👤 输入昵称</button>
+      <button type="button" class="nv-hdr-btn pri" id="nvBoardBtn">📊 排行 <span class="nv-badge-cnt" id="nvTotalBadge" style="display:none">0</span></button>
+      <button type="button" class="imm-launch" onclick="openSrlImmerse(null)">沉浸模式 · 一套一套看 ▸</button>
+      <a class="nav-pill" href="./">← 回北加小木屋互动地图</a>
+      
+    </div>
+  </div>
+
+  <h1>The Sea Ranch Lodge 全房型介绍、真实窗景与 2048px 大图</h1>
+  <p class="lead">已直接核查官网全系 <strong>6 种主楼悬崖酒店房（共 17 间）</strong> + <strong>19 套 Sea Ranch Living 大师独栋私宅</strong>，已同步官网实时 SynXis 含税价，重点对比本周末 (<strong>12/12 到 14</strong>) 与下周末 (<strong>12/19 到 21</strong>)。所有房间均由 NICOLEHOLLIS 翻新（全屋无电视、标配 Brooklinen 床品、Bathing Culture 有机洗护、望远镜、登山杖与红酒），点击任意照片可全屏放大看 2048px 细节。</p>
+
+  <section class="hero-grid">
+    <div class="hero-photos">
+      <div class="hero-pcard" onclick="openSingleLightbox('assets/srl/LODGE_exterior.jpg','The Sea Ranch Lodge 主楼经典红木庭院实拍 (1920px)')">
+        <img src="assets/srl/LODGE_exterior.jpg" alt="The Sea Ranch Lodge Courtyard">
+        <span>主楼红木庭院实拍 ⤢</span>
+      </div>
+      <div class="hero-pcard" onclick="openSingleLightbox('assets/srl/LODGE_bluff.jpg','The Sea Ranch Lodge 悬崖海岸线与 Bluff Trail 实拍 (1920px)')">
+        <img src="assets/srl/LODGE_bluff.jpg" alt="The Sea Ranch Coastal Bluffs">
+        <span>主楼门前悬崖海景 ⤢</span>
+      </div>
+    </div>
+    <div class="verdict-card">
+      <div>
+        <div class="vc-head">
+          <b>12/12 本周末 vs 12/19 下周末实时房态对比</b>
+          <span class="vc-tag">下周末全站解放 13 套（含主楼 + 悬崖半岛独栋）</span>
+        </div>
+        <ul class="vc-list" style="margin-top:10px">
+          <li><strong>下周末 12/19 到 21 大爆发（共 13 种房型 / 独栋有房）：</strong><strong>主楼悬崖酒店房</strong>放出 3 种（LR $1,655 / LS $1,826 / 旗舰海景 DLS $2,054）；<strong>Sea Ranch Living 独栋</strong>放出 9 套 2 晚起订（如 AIA 大奖半岛名宅 <strong>Galleons Point $2,983</strong>、3 成人真床 + 180° 海景热浴缸 <strong>Spring Meadow $2,337</strong>、3 真床 + 热浴缸 <strong>Deerfield $1,984</strong>），周五 12/18 到 21 连住 3 晚还多出 <strong>Shanti House</strong>（$4,651）。</li>
+          <li><strong>本周末 12/12 到 14（2 晚）仅剩 2 套独栋：</strong><strong>Tallgrass</strong>（$1,632 全含税 · 全景海景，但阁楼 2 张小床写明不适合成人，无热浴缸）与 <strong>White Fir Wood</strong>（$2,161 全含税 · 创始大师原宅 + 雪松热浴缸，仅 2 张 Queen 床）；12/11 到 14 连住 3 晚可定 <strong>Spring Meadow</strong>（$3,270）。</li>
+          
+        </ul>
+      </div>
+      <div class="vc-foot">
+        <strong>退改红线（务必注意）：</strong>下单即收全款，入住前 14 天以前可退，<strong>入住前 14 天内全额不可退款</strong>（今天定 12/12 或 12/19 入住均不可退）。
+      </div>
+    </div>
+  </section>
+
+  <section class="matrix-card">
+    <div class="matrix-head">
+      <h2>主楼 6 种酒店房型一览对比（点击任意一行跳看大图与窗景）</h2>
+      <span>全部为含全税费 2 晚或 3 晚总价 · 12/12 到 14 主楼全满</span>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>房型与楼层</th>
+          <th>真实 View 等级</th>
+          <th>床型</th>
+          <th>Malm 壁炉</th>
+          <th>平日 2 晚参考</th>
+          <th>下周末 12/19 到 21</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr onclick="jumpTo('room-DLS')" style="cursor:pointer">
+          <td><strong>Deluxe Lodge Studio</strong><div class="t-sub">2 楼 · 400 sq. ft.</div></td>
+          <td>S 级 · 二楼转角无遮挡海浪全景</td>
+          <td>主流 1 King + 1 Queen（半私密阁楼）</td>
+          <td>必带 ✓</td>
+          <td>$1,575</td>
+          <td><span class="ok-txt">$2,054</span></td>
+          
+        </tr>
+        <tr onclick="jumpTo('room-LS')" style="cursor:pointer">
+          <td><strong>Lodge Studio</strong><div class="t-sub">1 楼为主 · 310 到 320 sq. ft.</div></td>
+          <td>A+ 级 · 超宽横幅太平洋 + 草原海景</td>
+          <td>主流 1 King </td>
+          <td>必带 ✓</td>
+          <td>$1,347</td>
+          <td><span class="ok-txt">$1,826</span></td>
+          
+        </tr>
+        <tr onclick="jumpTo('room-DLR')" style="cursor:pointer">
+          <td><strong>Deluxe Lodge Room</strong><div class="t-sub">2 楼 · 235 到 400 sq. ft.</div></td>
+          <td>A+ 级 · 二楼太平洋 + 草原日落景</td>
+          <td>1 King + 1 Queen（半私密阁楼）</td>
+          <td>无</td>
+          <td>$1,290</td>
+          <td><span class="muted">已满</span></td>
+          
+        </tr>
+        <tr onclick="jumpTo('room-GRR')" style="cursor:pointer">
+          <td><strong>Gualala River Room</strong><div class="t-sub">1 楼 · 277 sq. ft.</div></td>
+          <td>A 级 · 草原 + Gualala 海湾侧海景</td>
+          <td>1 Queen Bed</td>
+          <td>必带 ✓</td>
+          <td>$1,119</td>
+          <td><span class="muted">已满</span></td>
+          
+        </tr>
+        <tr onclick="jumpTo('room-LR')" style="cursor:pointer">
+          <td><strong>Lodge Room</strong><div class="t-sub">1 楼或 2 楼 · 240 到 260 sq. ft.</div></td>
+          <td>A 级 · 太平洋 + 草原日落景</td>
+          <td>1 King Bed</td>
+          <td>部分有</td>
+          <td>$1,176</td>
+          <td><span class="ok-txt">$1,655</span></td>
+          
+        </tr>
+        <tr onclick="jumpTo('room-ADA')" style="cursor:pointer">
+          <td><strong>ADA Lodge Room</strong><div class="t-sub">1 楼无障碍通道 · 260 sq. ft.</div></td>
+          <td>A 级 · 窗台直望海岸草甸与太平洋</td>
+          <td>1 King Bed</td>
+          <td>必带 ✓</td>
+          <td>$1,176</td>
+          <td><span class="muted">已满</span></td>
+          
+        </tr></tbody>
+    </table>
+  </section>
+
+  <div class="filter-bar">
+    <div class="tabs" id="filterTabs">
+      <button type="button" class="f-btn active" data-f="all">全部 25 套</button>
+      <button type="button" class="f-btn hot" data-f="wknd">本周末可订 (3 套)</button>
+      <button type="button" class="f-btn hot" data-f="nextwknd">下周末可订 (13 套)</button>
+      <button type="button" class="f-btn" data-f="lodge">主楼 6 种酒店房</button>
+      <button type="button" class="f-btn" data-f="living">Sea Ranch Living 独栋 (19 套)</button>
+      <button type="button" class="f-btn" data-f="hottub">带室外热浴缸</button>
+      <button type="button" class="f-btn" data-f="adult3">3+ 成人大真床</button>
+    </div>
+    <div style="display:inline-flex;align-items:center;gap:12px">
+      <span class="count-lbl" id="countLbl">当前显示 <b>25</b> 种房型 / 独栋</span>
+      <button type="button" class="imm-launch" onclick="openSrlImmerse(null)">沉浸看房 ▸</button>
+    </div>
+  </div>
+
+  <div id="secLodge">
+    <div class="sec-hdr">
+      <h2>第一部分：主楼 17 间悬崖酒店房（6 种房型 · 实拍大图与窗景）</h2>
+      <span>就在主楼 60 Sea Walk Dr，步行 1 分钟到餐厅、壁炉酒吧与悬崖步道</span>
+    </div>
+    <div class="cards-stack">
+    <article class="room-card" id="room-DLS" data-group="lodge" data-wknd="0" data-nextwknd="1" data-holiday="1" data-hottub="0" data-adult3="1">
+      <div class="gal-col" data-gallery='[{&quot;src&quot;: &quot;assets/srl/DLS_0.jpg&quot;, &quot;cap&quot;: &quot;Deluxe Lodge Studio（二楼海景阁楼壁炉套房） · 2 楼转角 L 形海景大飘窗，直看太平洋白浪&quot;}, {&quot;src&quot;: &quot;assets/srl/DLS_1.jpg&quot;, &quot;cap&quot;: &quot;Deluxe Lodge Studio（二楼海景阁楼壁炉套房） · 室内实木楼梯通往半私密阁楼床区&quot;}, {&quot;src&quot;: &quot;assets/srl/LODGE_solarium.jpg&quot;, &quot;cap&quot;: &quot;Deluxe Lodge Studio（二楼海景阁楼壁炉套房） · 二楼阁楼套房全景：King 大床 + 阁楼梯 + 办公区&quot;}, {&quot;src&quot;: &quot;assets/srl/DLS_2.jpg&quot;, &quot;cap&quot;: &quot;Deluxe Lodge Studio（二楼海景阁楼壁炉套房） · 阁楼 / 卧室暖陶红壁灯细节&quot;}, {&quot;src&quot;: &quot;assets/srl/DLS_3.jpg&quot;, &quot;cap&quot;: &quot;Deluxe Lodge Studio（二楼海景阁楼壁炉套房） · 经典深海蓝手工瓷砖卫浴与原木台面&quot;}, {&quot;src&quot;: &quot;assets/srl/LR_3.jpg&quot;, &quot;cap&quot;: &quot;Deluxe Lodge Studio（二楼海景阁楼壁炉套房） · 标志性超大圆形镜面洗漱台&quot;}]'>
+        <div class="hero-stage" onclick="openLightbox(this.parentElement, Number(this.dataset.idx||0))" data-idx="0" title="点击查看大图">
+          <img class="hero-img" src="assets/srl/DLS_0.jpg" alt="2 楼转角 L 形海景大飘窗，直看太平洋白浪">
+          <span class="zoom-hint">点击看 2048px 大图 ⤢</span>
+          <span class="hero-cap">2 楼转角 L 形海景大飘窗，直看太平洋白浪</span>
+        </div>
+        <div class="th-strip"><button type="button" class="th-btn active" data-src="assets/srl/DLS_0.jpg" data-cap="2 楼转角 L 形海景大飘窗，直看太平洋白浪" data-idx="0"><img src="assets/srl/DLS_0.jpg" alt="2 楼转角 L 形海景大飘窗，直看太平洋白浪" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/DLS_1.jpg" data-cap="室内实木楼梯通往半私密阁楼床区" data-idx="1"><img src="assets/srl/DLS_1.jpg" alt="室内实木楼梯通往半私密阁楼床区" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/LODGE_solarium.jpg" data-cap="二楼阁楼套房全景：King 大床 + 阁楼梯 + 办公区" data-idx="2"><img src="assets/srl/LODGE_solarium.jpg" alt="二楼阁楼套房全景：King 大床 + 阁楼梯 + 办公区" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/DLS_2.jpg" data-cap="阁楼 / 卧室暖陶红壁灯细节" data-idx="3"><img src="assets/srl/DLS_2.jpg" alt="阁楼 / 卧室暖陶红壁灯细节" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/DLS_3.jpg" data-cap="经典深海蓝手工瓷砖卫浴与原木台面" data-idx="4"><img src="assets/srl/DLS_3.jpg" alt="经典深海蓝手工瓷砖卫浴与原木台面" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/LR_3.jpg" data-cap="标志性超大圆形镜面洗漱台" data-idx="5"><img src="assets/srl/LR_3.jpg" alt="标志性超大圆形镜面洗漱台" loading="lazy"></button></div>
+      </div>
+      <div class="info-col">
+        <div class="card-top">
+          <span class="tier-pill lodge">主楼旗舰 · 2 楼最佳全景海景</span>
+          <span class="code-tag">主楼酒店房 · DLS</span>
+        </div>
+        <h3>Deluxe Lodge Studio（二楼海景阁楼壁炉套房）</h3>
+        <div class="rate-row"><span class="rp sold">本周末 12/12 到 14 已满</span><span class="rp ok">下周末 12/19 到 21：$2,054 / 2晚</span><span class="rp ref">平日参考：$1,575 / 2晚</span></div>
+        <div class="view-box">
+          <div class="vb-head">窗外真实 View · S 级 · 二楼转角无遮挡海浪全景</div>
+          <p>主楼 17 间房里视野天花板！位于 2 楼，越过草甸直接俯瞰太平洋白浪与海岸悬崖，L 形实木软垫大飘窗把转角全景框成一幅画，配有双筒望远镜可直接在飘窗上看 12 月南迁灰鲸。</p>
+        </div>
+        <div class="spec-grid">
+          <div><span>面积</span><b>400 sq. ft.（主楼最大）</b></div>
+          <div><span>楼层</span><b>2 楼（最高私密性 + 无遮挡视野）</b></div>
+          <div class="wide"><span>床型配置</span><b>主流 1 King + 1 Queen（半私密阁楼）· 另有 1 间稀缺 3 Queen 房型</b></div>
+          <div><span>壁炉</span><b>必带（黑色立式 Malm 壁炉）</b></div>
+          <div><span>卫浴</span><b>步入式深海蓝砖淋浴（无浴缸）</b></div>
+          <div><span>可住人数</span><b>最多 4 人（3 Queen 房需致电确认锁定）</b></div>
+          <div><span>宠物政策</span><b>不可带狗</b></div>
+        </div>
+        <p class="desc-p"><b>室内设计细节：</b>室内有独立实木小楼梯通往半私密阁楼床区（看下方实拍图 2），全原木板壁配暖陶红壁灯、写字台、手冲咖啡与 Klipsch 音响（无电视）。</p>
+        <div class="caveat-box"><b>实话提醒：</b>本周末 12/12 到 14 已订满；下周末 12/19 到 21 ($2,054 / 2晚) 仍有房。如果一定要 3 张 Queen 床的那一间，预订后必须立刻致电 707-579-9777 备注锁定。</div>
+        <div class="card-cta">
+          <button type="button" class="btn-sec" onclick="openSrlImmerse('room-DLS')">沉浸模式看这套 ▸</button>
+          <a class="btn-pri" href="https://www.thesearanchlodge.com/book#/booking/step-1?room=DLS" target="_blank" rel="noopener">查实时日历 ↗</a>
+          <button type="button" class="btn-elim" onclick="eliminateSrlRoom('DLS', this)">淘汰</button>
+        </div>
+      </div>
+    </article>
+    <article class="room-card" id="room-LS" data-group="lodge" data-wknd="0" data-nextwknd="1" data-holiday="1" data-hottub="0" data-adult3="0">
+      <div class="gal-col" data-gallery='[{&quot;src&quot;: &quot;assets/srl/LS_1.jpg&quot;, &quot;cap&quot;: &quot;Lodge Studio（壁炉海景宽敞大房） · 标志性宽幅海景横窗 + 软垫卡座 + 左侧 Malm 壁炉&quot;}, {&quot;src&quot;: &quot;assets/srl/LS_0.jpg&quot;, &quot;cap&quot;: &quot;Lodge Studio（壁炉海景宽敞大房） · King 大床与原木墙面、编织艺术挂毯&quot;}, {&quot;src&quot;: &quot;assets/srl/LS_2.jpg&quot;, &quot;cap&quot;: &quot;Lodge Studio（壁炉海景宽敞大房） · 深海蓝砖步入式淋浴间与原木台面&quot;}, {&quot;src&quot;: &quot;assets/srl/LS_3.jpg&quot;, &quot;cap&quot;: &quot;Lodge Studio（壁炉海景宽敞大房） · 圆形大镜面与 Bathing Culture 有机洗护&quot;}]'>
+        <div class="hero-stage" onclick="openLightbox(this.parentElement, Number(this.dataset.idx||0))" data-idx="0" title="点击查看大图">
+          <img class="hero-img" src="assets/srl/LS_1.jpg" alt="标志性宽幅海景横窗 + 软垫卡座 + 左侧 Malm 壁炉">
+          <span class="zoom-hint">点击看 2048px 大图 ⤢</span>
+          <span class="hero-cap">标志性宽幅海景横窗 + 软垫卡座 + 左侧 Malm 壁炉</span>
+        </div>
+        <div class="th-strip"><button type="button" class="th-btn active" data-src="assets/srl/LS_1.jpg" data-cap="标志性宽幅海景横窗 + 软垫卡座 + 左侧 Malm 壁炉" data-idx="0"><img src="assets/srl/LS_1.jpg" alt="标志性宽幅海景横窗 + 软垫卡座 + 左侧 Malm 壁炉" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/LS_0.jpg" data-cap="King 大床与原木墙面、编织艺术挂毯" data-idx="1"><img src="assets/srl/LS_0.jpg" alt="King 大床与原木墙面、编织艺术挂毯" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/LS_2.jpg" data-cap="深海蓝砖步入式淋浴间与原木台面" data-idx="2"><img src="assets/srl/LS_2.jpg" alt="深海蓝砖步入式淋浴间与原木台面" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/LS_3.jpg" data-cap="圆形大镜面与 Bathing Culture 有机洗护" data-idx="3"><img src="assets/srl/LS_3.jpg" alt="圆形大镜面与 Bathing Culture 有机洗护" loading="lazy"></button></div>
+      </div>
+      <div class="info-col">
+        <div class="card-top">
+          <span class="tier-pill lodge">主楼人气王 · 宽幅海景窗 + 壁炉</span>
+          <span class="code-tag">主楼酒店房 · LS</span>
+        </div>
+        <h3>Lodge Studio（壁炉海景宽敞大房）</h3>
+        <div class="rate-row"><span class="rp sold">本周末 12/12 到 14 已满</span><span class="rp ok">下周末 12/19 到 21：$1,826 / 2晚</span><span class="rp ref">平日参考：$1,347 / 2晚</span></div>
+        <div class="view-box">
+          <div class="vb-head">窗外真实 View · A+ 级 · 超宽横幅太平洋 + 草原海景</div>
+          <p>看图 1 实拍：一整面宽幅落地横窗正对金色海崖草甸和远方太平洋海面，窗边做满内置软垫卡座，左手边紧挨黑色 Malm 暖炉，躺着烤火看海日落体验极好。</p>
+        </div>
+        <div class="spec-grid">
+          <div><span>面积</span><b>310 到 320 sq. ft.</b></div>
+          <div><span>楼层</span><b>1 楼为主（部分可带狗）</b></div>
+          <div class="wide"><span>床型配置</span><b>主流 1 King · 另有 1 间 2 Queen 房型</b></div>
+          <div><span>壁炉</span><b>必带（黑色立式 Malm 壁炉）</b></div>
+          <div><span>卫浴</span><b>步入式深海蓝砖淋浴（无浴缸）</b></div>
+          <div><span>可住人数</span><b>2 到 4 人</b></div>
+          <div><span>宠物政策</span><b>可带狗（需提前告知，$150/次）</b></div>
+        </div>
+        <p class="desc-p"><b>室内设计细节：</b>比标准 Lodge Room 宽敞约 60 sq. ft.，多出一整块壁炉会客休息区，King 大床配编织挂毯和陶土色床盖，标配 Klipsch 音响、手冲咖啡与迎宾红酒。</p>
+        <div class="caveat-box"><b>实话提醒：</b>本周末 12/12 到 14 已满；下周末 12/19 到 21 ($1,826 / 2晚) 可订。如果住 2 人追求氛围感，性价比高于 DLS。</div>
+        <div class="card-cta">
+          <button type="button" class="btn-sec" onclick="openSrlImmerse('room-LS')">沉浸模式看这套 ▸</button>
+          <a class="btn-pri" href="https://www.thesearanchlodge.com/book#/booking/step-1?room=LS" target="_blank" rel="noopener">查实时日历 ↗</a>
+          <button type="button" class="btn-elim" onclick="eliminateSrlRoom('LS', this)">淘汰</button>
+        </div>
+      </div>
+    </article>
+    <article class="room-card" id="room-DLR" data-group="lodge" data-wknd="0" data-nextwknd="0" data-holiday="0" data-hottub="0" data-adult3="0">
+      <div class="gal-col" data-gallery='[{&quot;src&quot;: &quot;assets/srl/DLR_0.jpg&quot;, &quot;cap&quot;: &quot;Deluxe Lodge Room（二楼阁楼双床海景房） · 二楼室内实木楼梯通往半私密 Queen 阁楼&quot;}, {&quot;src&quot;: &quot;assets/srl/LODGE_solarium.jpg&quot;, &quot;cap&quot;: &quot;Deluxe Lodge Room（二楼阁楼双床海景房） · 二楼阁楼房型完整布局：主床 + 阁楼梯 + 书桌&quot;}, {&quot;src&quot;: &quot;assets/srl/DLR_1.jpg&quot;, &quot;cap&quot;: &quot;Deluxe Lodge Room（二楼阁楼双床海景房） · 床头陶红壁灯与极简白木墙面&quot;}, {&quot;src&quot;: &quot;assets/srl/DLR_2.jpg&quot;, &quot;cap&quot;: &quot;Deluxe Lodge Room（二楼阁楼双床海景房） · 深海蓝砖淋浴间与实木洗手台&quot;}, {&quot;src&quot;: &quot;assets/srl/DLR_3.jpg&quot;, &quot;cap&quot;: &quot;Deluxe Lodge Room（二楼阁楼双床海景房） · 圆镜洗漱台与本地手作陶瓷细节&quot;}]'>
+        <div class="hero-stage" onclick="openLightbox(this.parentElement, Number(this.dataset.idx||0))" data-idx="0" title="点击查看大图">
+          <img class="hero-img" src="assets/srl/DLR_0.jpg" alt="二楼室内实木楼梯通往半私密 Queen 阁楼">
+          <span class="zoom-hint">点击看 2048px 大图 ⤢</span>
+          <span class="hero-cap">二楼室内实木楼梯通往半私密 Queen 阁楼</span>
+        </div>
+        <div class="th-strip"><button type="button" class="th-btn active" data-src="assets/srl/DLR_0.jpg" data-cap="二楼室内实木楼梯通往半私密 Queen 阁楼" data-idx="0"><img src="assets/srl/DLR_0.jpg" alt="二楼室内实木楼梯通往半私密 Queen 阁楼" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/LODGE_solarium.jpg" data-cap="二楼阁楼房型完整布局：主床 + 阁楼梯 + 书桌" data-idx="1"><img src="assets/srl/LODGE_solarium.jpg" alt="二楼阁楼房型完整布局：主床 + 阁楼梯 + 书桌" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/DLR_1.jpg" data-cap="床头陶红壁灯与极简白木墙面" data-idx="2"><img src="assets/srl/DLR_1.jpg" alt="床头陶红壁灯与极简白木墙面" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/DLR_2.jpg" data-cap="深海蓝砖淋浴间与实木洗手台" data-idx="3"><img src="assets/srl/DLR_2.jpg" alt="深海蓝砖淋浴间与实木洗手台" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/DLR_3.jpg" data-cap="圆镜洗漱台与本地手作陶瓷细节" data-idx="4"><img src="assets/srl/DLR_3.jpg" alt="圆镜洗漱台与本地手作陶瓷细节" loading="lazy"></button></div>
+      </div>
+      <div class="info-col">
+        <div class="card-top">
+          <span class="tier-pill lodge">2 楼双床带阁楼 · 无壁炉</span>
+          <span class="code-tag">主楼酒店房 · DLR</span>
+        </div>
+        <h3>Deluxe Lodge Room（二楼阁楼双床海景房）</h3>
+        <div class="rate-row"><span class="rp sold">本周末 12/12 到 14 已满</span><span class="rp ref">平日参考：$1,290 / 2晚</span></div>
+        <div class="view-box">
+          <div class="vb-head">窗外真实 View · A+ 级 · 二楼太平洋 + 草原日落景</div>
+          <p>和旗舰 DLS 一样位于 2 楼，视野高挑开阔，看得到太平洋海岸线、原生草原与海面日落，配有内置海景窗边软垫卡座。</p>
+        </div>
+        <div class="spec-grid">
+          <div><span>面积</span><b>235 到 400 sq. ft.（含半私密阁楼）</b></div>
+          <div><span>楼层</span><b>2 楼（视野高、无楼上脚步声）</b></div>
+          <div class="wide"><span>床型配置</span><b>1 King + 1 Queen（半私密阁楼）</b></div>
+          <div><span>壁炉</span><b>无壁炉（最大取舍点）</b></div>
+          <div><span>卫浴</span><b>步入式深海蓝砖淋浴（无浴缸）</b></div>
+          <div><span>可住人数</span><b>最多 4 人</b></div>
+          <div><span>宠物政策</span><b>不可带狗</b></div>
+        </div>
+        <p class="desc-p"><b>室内设计细节：</b>核心优势是带实木小楼梯通向半私密 Queen 阁楼，适合 2 到 4 位朋友或家庭住主楼；标配 Bang &amp; Olufsen 防水蓝牙音箱、办公桌与手冲咖啡。</p>
+        <div class="caveat-box"><b>实话提醒：</b>注意它与 Deluxe Lodge Studio 最大的差别就是少了 Malm 壁炉！如果在冬天入住想要壁炉烤火氛围，建议加约 $140/晚升到 DLS。</div>
+        <div class="card-cta">
+          <button type="button" class="btn-sec" onclick="openSrlImmerse('room-DLR')">沉浸模式看这套 ▸</button>
+          <a class="btn-pri" href="https://www.thesearanchlodge.com/book#/booking/step-1?room=DLR" target="_blank" rel="noopener">查实时日历 ↗</a>
+          <button type="button" class="btn-elim" onclick="eliminateSrlRoom('DLR', this)">淘汰</button>
+        </div>
+      </div>
+    </article>
+    <article class="room-card" id="room-GRR" data-group="lodge" data-wknd="0" data-nextwknd="0" data-holiday="0" data-hottub="0" data-adult3="0">
+      <div class="gal-col" data-gallery='[{&quot;src&quot;: &quot;assets/srl/GRR_1.jpg&quot;, &quot;cap&quot;: &quot;Gualala River Room（瓜拉拉海湾壁炉露台房） · 实拍窗景：原生草甸与海湾视野 + 黑色锥形 Malm 壁炉&quot;}, {&quot;src&quot;: &quot;assets/srl/GRR_0.jpg&quot;, &quot;cap&quot;: &quot;Gualala River Room（瓜拉拉海湾壁炉露台房） · Queen 床与双开露台门、自然采光全景&quot;}, {&quot;src&quot;: &quot;assets/srl/GRR_2.jpg&quot;, &quot;cap&quot;: &quot;Gualala River Room（瓜拉拉海湾壁炉露台房） · 深海蓝砖淋浴间与实木墙面&quot;}]'>
+        <div class="hero-stage" onclick="openLightbox(this.parentElement, Number(this.dataset.idx||0))" data-idx="0" title="点击查看大图">
+          <img class="hero-img" src="assets/srl/GRR_1.jpg" alt="实拍窗景：原生草甸与海湾视野 + 黑色锥形 Malm 壁炉">
+          <span class="zoom-hint">点击看 2048px 大图 ⤢</span>
+          <span class="hero-cap">实拍窗景：原生草甸与海湾视野 + 黑色锥形 Malm 壁炉</span>
+        </div>
+        <div class="th-strip"><button type="button" class="th-btn active" data-src="assets/srl/GRR_1.jpg" data-cap="实拍窗景：原生草甸与海湾视野 + 黑色锥形 Malm 壁炉" data-idx="0"><img src="assets/srl/GRR_1.jpg" alt="实拍窗景：原生草甸与海湾视野 + 黑色锥形 Malm 壁炉" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/GRR_0.jpg" data-cap="Queen 床与双开露台门、自然采光全景" data-idx="1"><img src="assets/srl/GRR_0.jpg" alt="Queen 床与双开露台门、自然采光全景" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/GRR_2.jpg" data-cap="深海蓝砖淋浴间与实木墙面" data-idx="2"><img src="assets/srl/GRR_2.jpg" alt="深海蓝砖淋浴间与实木墙面" loading="lazy"></button></div>
+      </div>
+      <div class="info-col">
+        <div class="card-top">
+          <span class="tier-pill lodge">1 楼半私密露台 · 草原海湾景</span>
+          <span class="code-tag">主楼酒店房 · GRR</span>
+        </div>
+        <h3>Gualala River Room（瓜拉拉海湾壁炉露台房）</h3>
+        <div class="rate-row"><span class="rp sold">本周末 12/12 到 14 已满</span><span class="rp ref">平日参考：$1,119 / 2晚</span></div>
+        <div class="view-box">
+          <div class="vb-head">窗外真实 View · A 级 · 草原 + Gualala 海湾侧海景</div>
+          <p>看图 1 实拍：双面木框大窗外是大片翠绿原生草甸与远处的 Gualala 海湾、海岸松林，景色比正海崖更柔和静谧；双开玻璃门直接迈出到半私密户外露台吹海风。</p>
+        </div>
+        <div class="spec-grid">
+          <div><span>面积</span><b>277 sq. ft.（官网数据；订房系统标约 400 含露台）</b></div>
+          <div><span>楼层</span><b>1 楼（双开门直通半私密户外露台）</b></div>
+          <div class="wide"><span>床型配置</span><b>1 Queen Bed</b></div>
+          <div><span>壁炉</span><b>必带（黑色锥形 Malm 壁炉）</b></div>
+          <div><span>卫浴</span><b>步入式深海蓝砖淋浴（无浴缸）</b></div>
+          <div><span>可住人数</span><b>最多 2 人</b></div>
+          <div><span>宠物政策</span><b>可带狗（1 楼出入最方便）</b></div>
+        </div>
+        <p class="desc-p"><b>室内设计细节：</b>全原木板壁非常温暖，角落立着经典黑色锥形 Malm 壁炉，配两把蓝白条纹编织休闲椅与咖啡桌，特别适合两人窝在壁炉旁看书拼图。</p>
+        <div class="caveat-box"><b>实话提醒：</b>全主楼唯一一张 Queen 床（不是 King）的房型，房间偏小巧亲密，适合情侣或带狗出行，不适合 3 人以上。</div>
+        <div class="card-cta">
+          <button type="button" class="btn-sec" onclick="openSrlImmerse('room-GRR')">沉浸模式看这套 ▸</button>
+          <a class="btn-pri" href="https://www.thesearanchlodge.com/book#/booking/step-1?room=GRR" target="_blank" rel="noopener">查实时日历 ↗</a>
+          <button type="button" class="btn-elim" onclick="eliminateSrlRoom('GRR', this)">淘汰</button>
+        </div>
+      </div>
+    </article>
+    <article class="room-card" id="room-LR" data-group="lodge" data-wknd="0" data-nextwknd="1" data-holiday="1" data-hottub="0" data-adult3="0">
+      <div class="gal-col" data-gallery='[{&quot;src&quot;: &quot;assets/srl/LR_1.jpg&quot;, &quot;cap&quot;: &quot;Lodge Room（标准海景大床房） · 斜顶大纸灯 + 原木墙面 + King 大床全景&quot;}, {&quot;src&quot;: &quot;assets/srl/LR_0.jpg&quot;, &quot;cap&quot;: &quot;Lodge Room（标准海景大床房） · 床头定制白瓷壁灯与极简原木床背细节&quot;}, {&quot;src&quot;: &quot;assets/srl/LR_2.jpg&quot;, &quot;cap&quot;: &quot;Lodge Room（标准海景大床房） · 深海蓝砖步入式淋浴间&quot;}, {&quot;src&quot;: &quot;assets/srl/LR_3.jpg&quot;, &quot;cap&quot;: &quot;Lodge Room（标准海景大床房） · 圆形大镜面洗漱台与有机洗护&quot;}]'>
+        <div class="hero-stage" onclick="openLightbox(this.parentElement, Number(this.dataset.idx||0))" data-idx="0" title="点击查看大图">
+          <img class="hero-img" src="assets/srl/LR_1.jpg" alt="斜顶大纸灯 + 原木墙面 + King 大床全景">
+          <span class="zoom-hint">点击看 2048px 大图 ⤢</span>
+          <span class="hero-cap">斜顶大纸灯 + 原木墙面 + King 大床全景</span>
+        </div>
+        <div class="th-strip"><button type="button" class="th-btn active" data-src="assets/srl/LR_1.jpg" data-cap="斜顶大纸灯 + 原木墙面 + King 大床全景" data-idx="0"><img src="assets/srl/LR_1.jpg" alt="斜顶大纸灯 + 原木墙面 + King 大床全景" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/LR_0.jpg" data-cap="床头定制白瓷壁灯与极简原木床背细节" data-idx="1"><img src="assets/srl/LR_0.jpg" alt="床头定制白瓷壁灯与极简原木床背细节" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/LR_2.jpg" data-cap="深海蓝砖步入式淋浴间" data-idx="2"><img src="assets/srl/LR_2.jpg" alt="深海蓝砖步入式淋浴间" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/LR_3.jpg" data-cap="圆形大镜面洗漱台与有机洗护" data-idx="3"><img src="assets/srl/LR_3.jpg" alt="圆形大镜面洗漱台与有机洗护" loading="lazy"></button></div>
+      </div>
+      <div class="info-col">
+        <div class="card-top">
+          <span class="tier-pill lodge">主楼经典入门 · 性价比最高</span>
+          <span class="code-tag">主楼酒店房 · LR</span>
+        </div>
+        <h3>Lodge Room（标准海景大床房）</h3>
+        <div class="rate-row"><span class="rp sold">本周末 12/12 到 14 已满</span><span class="rp ok">下周末 12/19 到 21：$1,655 / 2晚</span><span class="rp ref">平日参考：$1,176 / 2晚</span></div>
+        <div class="view-box">
+          <div class="vb-head">窗外真实 View · A 级 · 太平洋 + 草原日落景</div>
+          <p>拥有太平洋海岸、草甸与日落窗景，部分房间带软垫窗台或休闲蓝椅，轻盈的斜顶白色天花配合大纸灯，白天采光极其清透。</p>
+        </div>
+        <div class="spec-grid">
+          <div><span>面积</span><b>240 到 260 sq. ft.</b></div>
+          <div><span>楼层</span><b>1 楼或 2 楼（1 楼部分房可带狗）</b></div>
+          <div class="wide"><span>床型配置</span><b>1 King Bed</b></div>
+          <div><span>壁炉</span><b>仅部分房间有（不保证）</b></div>
+          <div><span>卫浴</span><b>步入式深海蓝砖淋浴（无浴缸）</b></div>
+          <div><span>可住人数</span><b>最多 2 人</b></div>
+          <div><span>宠物政策</span><b>部分 1 楼房可带狗</b></div>
+        </div>
+        <p class="desc-p"><b>室内设计细节：</b>240 到 260 sq. ft. 属于精致紧凑型精品酒店尺幅，标配 King 大床、办公桌、小冰箱、手冲咖啡、Bang &amp; Olufsen 防水音箱与迎宾红酒。</p>
+        <div class="caveat-box"><b>实话提醒：</b>不保证带壁炉，空间也不算大。下周末 12/19 到 21 ($1,655 / 2晚) 仍有房，想要壁炉建议加约 $85/晚直接升到 Lodge Studio。</div>
+        <div class="card-cta">
+          <button type="button" class="btn-sec" onclick="openSrlImmerse('room-LR')">沉浸模式看这套 ▸</button>
+          <a class="btn-pri" href="https://www.thesearanchlodge.com/book#/booking/step-1?room=LR" target="_blank" rel="noopener">查实时日历 ↗</a>
+          <button type="button" class="btn-elim" onclick="eliminateSrlRoom('LR', this)">淘汰</button>
+        </div>
+      </div>
+    </article>
+    <article class="room-card" id="room-ADA" data-group="lodge" data-wknd="0" data-nextwknd="0" data-holiday="1" data-hottub="0" data-adult3="0">
+      <div class="gal-col" data-gallery='[{&quot;src&quot;: &quot;assets/srl/ADA_0.jpg&quot;, &quot;cap&quot;: &quot;ADA Lodge Room（无障碍壁炉飘窗大床房） · 实拍窗景：超宽原木海景飘窗卡座 + 窗边 Malm 壁炉&quot;}, {&quot;src&quot;: &quot;assets/srl/ADA_1.jpg&quot;, &quot;cap&quot;: &quot;ADA Lodge Room（无障碍壁炉飘窗大床房） · 书桌、壁炉与海景大飘窗完整视角&quot;}, {&quot;src&quot;: &quot;assets/srl/ADA_2.jpg&quot;, &quot;cap&quot;: &quot;ADA Lodge Room（无障碍壁炉飘窗大床房） · 深海蓝砖无障碍大淋浴间&quot;}, {&quot;src&quot;: &quot;assets/srl/ADA_3.jpg&quot;, &quot;cap&quot;: &quot;ADA Lodge Room（无障碍壁炉飘窗大床房） · 淋浴间定制雪松折叠坐凳细节&quot;}, {&quot;src&quot;: &quot;assets/srl/ADA_4.jpg&quot;, &quot;cap&quot;: &quot;ADA Lodge Room（无障碍壁炉飘窗大床房） · 低位无障碍洗漱台与自然采光&quot;}]'>
+        <div class="hero-stage" onclick="openLightbox(this.parentElement, Number(this.dataset.idx||0))" data-idx="0" title="点击查看大图">
+          <img class="hero-img" src="assets/srl/ADA_0.jpg" alt="实拍窗景：超宽原木海景飘窗卡座 + 窗边 Malm 壁炉">
+          <span class="zoom-hint">点击看 2048px 大图 ⤢</span>
+          <span class="hero-cap">实拍窗景：超宽原木海景飘窗卡座 + 窗边 Malm 壁炉</span>
+        </div>
+        <div class="th-strip"><button type="button" class="th-btn active" data-src="assets/srl/ADA_0.jpg" data-cap="实拍窗景：超宽原木海景飘窗卡座 + 窗边 Malm 壁炉" data-idx="0"><img src="assets/srl/ADA_0.jpg" alt="实拍窗景：超宽原木海景飘窗卡座 + 窗边 Malm 壁炉" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/ADA_1.jpg" data-cap="书桌、壁炉与海景大飘窗完整视角" data-idx="1"><img src="assets/srl/ADA_1.jpg" alt="书桌、壁炉与海景大飘窗完整视角" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/ADA_2.jpg" data-cap="深海蓝砖无障碍大淋浴间" data-idx="2"><img src="assets/srl/ADA_2.jpg" alt="深海蓝砖无障碍大淋浴间" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/ADA_3.jpg" data-cap="淋浴间定制雪松折叠坐凳细节" data-idx="3"><img src="assets/srl/ADA_3.jpg" alt="淋浴间定制雪松折叠坐凳细节" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/ADA_4.jpg" data-cap="低位无障碍洗漱台与自然采光" data-idx="4"><img src="assets/srl/ADA_4.jpg" alt="低位无障碍洗漱台与自然采光" loading="lazy"></button></div>
+      </div>
+      <div class="info-col">
+        <div class="card-top">
+          <span class="tier-pill lodge">无障碍 1 楼 · 必带壁炉 + 深飘窗</span>
+          <span class="code-tag">主楼酒店房 · ADA</span>
+        </div>
+        <h3>ADA Lodge Room（无障碍壁炉飘窗大床房）</h3>
+        <div class="rate-row"><span class="rp sold">本周末 12/12 到 14 已满</span><span class="rp ref">平日参考：$1,176 / 2晚</span></div>
+        <div class="view-box">
+          <div class="vb-head">窗外真实 View · A 级 · 窗台直望海岸草甸与太平洋</div>
+          <p>看图 1 与图 2 实拍：这间反而是个被低估的宝藏配置！整面深木框海景飘窗卡座正对草甸与大海，右手边紧邻黑色立式 Malm 壁炉，价格却和标准 Lodge Room 一模一样！</p>
+        </div>
+        <div class="spec-grid">
+          <div><span>面积</span><b>260 sq. ft.</b></div>
+          <div><span>楼层</span><b>1 楼无障碍通道</b></div>
+          <div class="wide"><span>床型配置</span><b>1 King Bed</b></div>
+          <div><span>壁炉</span><b>必带（窗边黑色 Malm 壁炉）</b></div>
+          <div><span>卫浴</span><b>无障碍平入式大淋浴（带原木坐凳）</b></div>
+          <div><span>可住人数</span><b>最多 2 人</b></div>
+          <div><span>宠物政策</span><b>可带狗</b></div>
+        </div>
+        <p class="desc-p"><b>室内设计细节：</b>除加州标准无障碍卫浴扶手与淋浴实木坐凳外，其余软装（Brooklinen 床品、B&amp;O 音箱、Bathing Culture 洗护、手冲咖啡）与标准房完全一致。</p>
+        <div class="caveat-box"><b>实话提醒：</b>浴室带无障碍扶手与低位洗手台。</div>
+        <div class="card-cta">
+          <button type="button" class="btn-sec" onclick="openSrlImmerse('room-ADA')">沉浸模式看这套 ▸</button>
+          <a class="btn-pri" href="https://www.thesearanchlodge.com/book#/booking/step-1?room=ADA" target="_blank" rel="noopener">查实时日历 ↗</a>
+          <button type="button" class="btn-elim" onclick="eliminateSrlRoom('ADA', this)">淘汰</button>
+        </div>
+      </div>
+    </article></div>
+  </div>
+
+  <div id="secLiving">
+    <div class="sec-hdr">
+      <h2>第二部分：Sea Ranch Living 19 套大师独栋私宅（按距主楼与湾区由近到远排序）</h2>
+      <span>从 1.2 英里到 8.0 英里由近到远排好 · 点上方「本周末可订 (3 套)」可直筛本周末有房</span>
+    </div>
+    <div class="cards-stack">
+    <article class="room-card " id="room-CC"
+      data-group="living"
+      data-wknd="0"
+      data-nextwknd="0"
+      data-holiday="0"
+      data-hottub="1"
+      data-adult3="1">
+      <div class="gal-col" data-gallery='[{&quot;src&quot;: &quot;assets/srl/CC_0.jpg&quot;, &quot;cap&quot;: &quot;Compass Close · 官方实拍图 1 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/CC_1.jpg&quot;, &quot;cap&quot;: &quot;Compass Close · 官方实拍图 2 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/CC_2.jpg&quot;, &quot;cap&quot;: &quot;Compass Close · 官方实拍图 3 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/CC_3.jpg&quot;, &quot;cap&quot;: &quot;Compass Close · 官方实拍图 4 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/CC_4.jpg&quot;, &quot;cap&quot;: &quot;Compass Close · 官方实拍图 5 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/CC_5.jpg&quot;, &quot;cap&quot;: &quot;Compass Close · 官方实拍图 6 / 6&quot;}]'>
+        <div class="hero-stage" onclick="openLightbox(this.parentElement, Number(this.dataset.idx||0))" data-idx="0" title="点击查看大图">
+          <img class="hero-img" src="assets/srl/CC_0.jpg" alt="Compass Close">
+          <span class="zoom-hint">点击看 2048px 大图 ⤢</span>
+          <span class="hero-cap">Compass Close · 共 6 张高清实拍</span>
+        </div>
+        <div class="th-strip"><button type="button" class="th-btn active" data-src="assets/srl/CC_0.jpg" data-cap="Compass Close 实拍图 1" data-idx="0"><img src="assets/srl/CC_0.jpg" alt="Compass Close" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/CC_1.jpg" data-cap="Compass Close 实拍图 2" data-idx="1"><img src="assets/srl/CC_1.jpg" alt="Compass Close" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/CC_2.jpg" data-cap="Compass Close 实拍图 3" data-idx="2"><img src="assets/srl/CC_2.jpg" alt="Compass Close" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/CC_3.jpg" data-cap="Compass Close 实拍图 4" data-idx="3"><img src="assets/srl/CC_3.jpg" alt="Compass Close" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/CC_4.jpg" data-cap="Compass Close 实拍图 5" data-idx="4"><img src="assets/srl/CC_4.jpg" alt="Compass Close" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/CC_5.jpg" data-cap="Compass Close 实拍图 6" data-idx="5"><img src="assets/srl/CC_5.jpg" alt="Compass Close" loading="lazy"></button></div>
+      </div>
+      <div class="info-col">
+        <div class="card-top">
+          <span class="tier-pill home">海景泡澡浴缸 + 热浴缸 · 距主楼 1.2 英里</span>
+          <span class="code-tag">Sea Ranch Living 独栋 · CC</span>
+        </div>
+        <h3>Compass Close</h3>
+        <div class="arch-line">建筑背景：全新翻新 Sea Ranch 经典林海坡宅</div>
+        <div class="rate-row"><span class="rp sold">本周末 12/12 到 14 已满</span></div>
+        <div class="view-box">
+          <div class="vb-head">窗外真实 View · S 级 · 穿林俯瞰白浪太平洋日落</div>
+          <p>看实拍图 1 与图 2：全屋最出片的是落地玻璃旁独立海景大浴缸 + 露台室外热浴缸，居高临下透过红木松梢看海面金光。</p>
+        </div>
+        <div class="spec-grid">
+          <div class="wide"><span>床位与卫浴</span><b>3 卧 3 卫 · 1 King + 3 Queen（4 张大真床，最多 8 人）</b></div>
+          <div class="wide"><span>面积与位置</span><b>2,339 sq. ft. · 距主楼 1.2 英里 · 可带狗 + EV 充电</b></div>
+          <div><span>室外热浴缸</span><b>有 ✓</b></div>
+          <div><span>3+ 成人真床</span><b>满足 ✓</b></div>
+        </div>
+        <div class="caveat-box"><b>实话提醒：</b>3 卧 3 卫高配宅，目前档期极紧，提前预订非常适合 3 到 4 组朋友同行。</div>
+        <div class="card-cta">
+          <button type="button" class="btn-sec" onclick="openSrlImmerse('room-CC')">沉浸模式看这套 ▸</button>
+          <a class="btn-pri" href="https://www.thesearanchlodge.com/lodging/compass-close" target="_blank" rel="noopener">官网介绍与预订 ↗</a>
+          <button type="button" class="btn-elim" onclick="eliminateSrlRoom('CC', this)">淘汰</button>
+        </div>
+      </div>
+    </article>
+    <article class="room-card " id="room-TH"
+      data-group="living"
+      data-wknd="0"
+      data-nextwknd="0"
+      data-holiday="0"
+      data-hottub="1"
+      data-adult3="1">
+      <div class="gal-col" data-gallery='[{&quot;src&quot;: &quot;assets/srl/TH_1.jpg&quot;, &quot;cap&quot;: &quot;Tarp House · 官方实拍图 1 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/TH_0.jpg&quot;, &quot;cap&quot;: &quot;Tarp House · 官方实拍图 2 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/TH_2.jpg&quot;, &quot;cap&quot;: &quot;Tarp House · 官方实拍图 3 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/TH_3.jpg&quot;, &quot;cap&quot;: &quot;Tarp House · 官方实拍图 4 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/TH_4.jpg&quot;, &quot;cap&quot;: &quot;Tarp House · 官方实拍图 5 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/TH_5.jpg&quot;, &quot;cap&quot;: &quot;Tarp House · 官方实拍图 6 / 6&quot;}]'>
+        <div class="hero-stage" onclick="openLightbox(this.parentElement, Number(this.dataset.idx||0))" data-idx="0" title="点击查看大图">
+          <img class="hero-img" src="assets/srl/TH_1.jpg" alt="Tarp House">
+          <span class="zoom-hint">点击看 2048px 大图 ⤢</span>
+          <span class="hero-cap">Tarp House · 共 6 张高清实拍</span>
+        </div>
+        <div class="th-strip"><button type="button" class="th-btn active" data-src="assets/srl/TH_1.jpg" data-cap="Tarp House 实拍图 1" data-idx="0"><img src="assets/srl/TH_1.jpg" alt="Tarp House" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/TH_0.jpg" data-cap="Tarp House 实拍图 2" data-idx="1"><img src="assets/srl/TH_0.jpg" alt="Tarp House" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/TH_2.jpg" data-cap="Tarp House 实拍图 3" data-idx="2"><img src="assets/srl/TH_2.jpg" alt="Tarp House" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/TH_3.jpg" data-cap="Tarp House 实拍图 4" data-idx="3"><img src="assets/srl/TH_3.jpg" alt="Tarp House" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/TH_4.jpg" data-cap="Tarp House 实拍图 5" data-idx="4"><img src="assets/srl/TH_4.jpg" alt="Tarp House" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/TH_5.jpg" data-cap="Tarp House 实拍图 6" data-idx="5"><img src="assets/srl/TH_5.jpg" alt="Tarp House" loading="lazy"></button></div>
+      </div>
+      <div class="info-col">
+        <div class="card-top">
+          <span class="tier-pill home">Obie Bowman FAIA 40 年代表作 · 森林艺术宅</span>
+          <span class="code-tag">Sea Ranch Living 独栋 · TH</span>
+        </div>
+        <h3>Tarp House</h3>
+        <div class="arch-line">建筑背景：Obie Bowman, FAIA（2022 Sea Ranch 杰出建筑师奖）</div>
+        <div class="rate-row"><span class="rp sold">本周末 12/12 到 14 已满</span><span class="rp ref">平日参考：$1,467 / 2晚</span></div>
+        <div class="view-box">
+          <div class="vb-head">窗外真实 View · 森林 S 级 · 双层巨幕红木森林窗（无海景）</div>
+          <p>看实拍图 2：整面双层格栅落地玻璃墙直面参天古红木林，像住在森林美术馆里；主屋 2 卧 + 独立客屋 King 套房，配热浴缸与壁炉。</p>
+        </div>
+        <div class="spec-grid">
+          <div class="wide"><span>床位与卫浴</span><b>3 卧 3 卫 · 2 King + 1 Queen（全独立大床，最多 6 人）</b></div>
+          <div class="wide"><span>面积与位置</span><b>2,343 sq. ft. · 距主楼 1.6 英里</b></div>
+          <div><span>室外热浴缸</span><b>有 ✓</b></div>
+          <div><span>3+ 成人真床</span><b>满足 ✓</b></div>
+        </div>
+        <div class="caveat-box"><b>实话提醒：</b>纯森林景观无海景，但建筑含金量与 3 卧 3 卫性价比极高（2 月周末只要 $1,702 / 2晚！）。</div>
+        <div class="card-cta">
+          <button type="button" class="btn-sec" onclick="openSrlImmerse('room-TH')">沉浸模式看这套 ▸</button>
+          <a class="btn-pri" href="https://www.thesearanchlodge.com/lodging/tarp-house" target="_blank" rel="noopener">官网介绍与预订 ↗</a>
+          <button type="button" class="btn-elim" onclick="eliminateSrlRoom('TH', this)">淘汰</button>
+        </div>
+      </div>
+    </article>
+    <article class="room-card " id="room-TRH"
+      data-group="living"
+      data-wknd="0"
+      data-nextwknd="0"
+      data-holiday="0"
+      data-hottub="1"
+      data-adult3="1">
+      <div class="gal-col" data-gallery='[{&quot;src&quot;: &quot;assets/srl/TRH_0.jpg&quot;, &quot;cap&quot;: &quot;Third Rock · 官方实拍图 1 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/TRH_1.jpg&quot;, &quot;cap&quot;: &quot;Third Rock · 官方实拍图 2 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/TRH_2.jpg&quot;, &quot;cap&quot;: &quot;Third Rock · 官方实拍图 3 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/TRH_3.jpg&quot;, &quot;cap&quot;: &quot;Third Rock · 官方实拍图 4 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/TRH_4.jpg&quot;, &quot;cap&quot;: &quot;Third Rock · 官方实拍图 5 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/TRH_5.jpg&quot;, &quot;cap&quot;: &quot;Third Rock · 官方实拍图 6 / 6&quot;}]'>
+        <div class="hero-stage" onclick="openLightbox(this.parentElement, Number(this.dataset.idx||0))" data-idx="0" title="点击查看大图">
+          <img class="hero-img" src="assets/srl/TRH_0.jpg" alt="Third Rock">
+          <span class="zoom-hint">点击看 2048px 大图 ⤢</span>
+          <span class="hero-cap">Third Rock · 共 6 张高清实拍</span>
+        </div>
+        <div class="th-strip"><button type="button" class="th-btn active" data-src="assets/srl/TRH_0.jpg" data-cap="Third Rock 实拍图 1" data-idx="0"><img src="assets/srl/TRH_0.jpg" alt="Third Rock" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/TRH_1.jpg" data-cap="Third Rock 实拍图 2" data-idx="1"><img src="assets/srl/TRH_1.jpg" alt="Third Rock" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/TRH_2.jpg" data-cap="Third Rock 实拍图 3" data-idx="2"><img src="assets/srl/TRH_2.jpg" alt="Third Rock" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/TRH_3.jpg" data-cap="Third Rock 实拍图 4" data-idx="3"><img src="assets/srl/TRH_3.jpg" alt="Third Rock" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/TRH_4.jpg" data-cap="Third Rock 实拍图 5" data-idx="4"><img src="assets/srl/TRH_4.jpg" alt="Third Rock" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/TRH_5.jpg" data-cap="Third Rock 实拍图 6" data-idx="5"><img src="assets/srl/TRH_5.jpg" alt="Third Rock" loading="lazy"></button></div>
+      </div>
+      <div class="info-col">
+        <div class="card-top">
+          <span class="tier-pill home">Architects Row · 植被屋顶 + 玻璃暖房</span>
+          <span class="code-tag">Sea Ranch Living 独栋 · TRH</span>
+        </div>
+        <h3>Third Rock</h3>
+        <div class="arch-line">建筑背景：位于 Sea Ranch 著名建筑师街（Architects Row）</div>
+        <div class="rate-row"><span class="rp sold">本周末 12/12 到 14 已满</span><span class="rp ref">平日参考：$2,102 / 2晚</span></div>
+        <div class="view-box">
+          <div class="vb-head">窗外真实 View · A+ 级 · 野生动物草甸俯瞰海崖</div>
+          <p>极富辨识度的斜坡玻璃采光窗 + 活体生态屋顶（Living Roof），双面壁炉直通室外草坪与热浴缸，屋内还配黑胶唱片收藏。</p>
+        </div>
+        <div class="spec-grid">
+          <div class="wide"><span>床位与卫浴</span><b>3 卧 2 卫 · 1 King + 2 Queen（最多 6 人）</b></div>
+          <div class="wide"><span>面积与位置</span><b>1,810 sq. ft. · 距主楼 1.6 英里 · EV 充电</b></div>
+          <div><span>室外热浴缸</span><b>有 ✓</b></div>
+          <div><span>3+ 成人真床</span><b>满足 ✓</b></div>
+        </div>
+        <div class="caveat-box"><b>实话提醒：</b>12 月周末已满，适合未来提前 1 到 2 个月预约（平日约 $2,102 / 2晚）。</div>
+        <div class="card-cta">
+          <button type="button" class="btn-sec" onclick="openSrlImmerse('room-TRH')">沉浸模式看这套 ▸</button>
+          <a class="btn-pri" href="https://www.thesearanchlodge.com/lodging/third-rock" target="_blank" rel="noopener">官网介绍与预订 ↗</a>
+          <button type="button" class="btn-elim" onclick="eliminateSrlRoom('TRH', this)">淘汰</button>
+        </div>
+      </div>
+    </article>
+    <article class="room-card " id="room-CLP"
+      data-group="living"
+      data-wknd="0"
+      data-nextwknd="0"
+      data-holiday="0"
+      data-hottub="1"
+      data-adult3="1">
+      <div class="gal-col" data-gallery='[{&quot;src&quot;: &quot;assets/srl/CLP_0.jpg&quot;, &quot;cap&quot;: &quot;Clippers Reach · 官方实拍图 1 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/CLP_1.jpg&quot;, &quot;cap&quot;: &quot;Clippers Reach · 官方实拍图 2 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/CLP_4.jpg&quot;, &quot;cap&quot;: &quot;Clippers Reach · 官方实拍图 3 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/CLP_2.jpg&quot;, &quot;cap&quot;: &quot;Clippers Reach · 官方实拍图 4 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/CLP_3.jpg&quot;, &quot;cap&quot;: &quot;Clippers Reach · 官方实拍图 5 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/CLP_5.jpg&quot;, &quot;cap&quot;: &quot;Clippers Reach · 官方实拍图 6 / 6&quot;}]'>
+        <div class="hero-stage" onclick="openLightbox(this.parentElement, Number(this.dataset.idx||0))" data-idx="0" title="点击查看大图">
+          <img class="hero-img" src="assets/srl/CLP_0.jpg" alt="Clippers Reach">
+          <span class="zoom-hint">点击看 2048px 大图 ⤢</span>
+          <span class="hero-cap">Clippers Reach · 共 6 张高清实拍</span>
+        </div>
+        <div class="th-strip"><button type="button" class="th-btn active" data-src="assets/srl/CLP_0.jpg" data-cap="Clippers Reach 实拍图 1" data-idx="0"><img src="assets/srl/CLP_0.jpg" alt="Clippers Reach" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/CLP_1.jpg" data-cap="Clippers Reach 实拍图 2" data-idx="1"><img src="assets/srl/CLP_1.jpg" alt="Clippers Reach" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/CLP_4.jpg" data-cap="Clippers Reach 实拍图 3" data-idx="2"><img src="assets/srl/CLP_4.jpg" alt="Clippers Reach" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/CLP_2.jpg" data-cap="Clippers Reach 实拍图 4" data-idx="3"><img src="assets/srl/CLP_2.jpg" alt="Clippers Reach" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/CLP_3.jpg" data-cap="Clippers Reach 实拍图 5" data-idx="4"><img src="assets/srl/CLP_3.jpg" alt="Clippers Reach" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/CLP_5.jpg" data-cap="Clippers Reach 实拍图 6" data-idx="5"><img src="assets/srl/CLP_5.jpg" alt="Clippers Reach" loading="lazy"></button></div>
+      </div>
+      <div class="info-col">
+        <div class="card-top">
+          <span class="tier-pill home">Malcolm Davis 亲为父母设计 · 1.7 英里近主楼</span>
+          <span class="code-tag">Sea Ranch Living 独栋 · CLP</span>
+        </div>
+        <h3>Clippers Reach</h3>
+        <div class="arch-line">建筑背景：Malcolm Davis 建筑师灵感源自海岸羊舍</div>
+        <div class="rate-row"><span class="rp sold">本周末 12/12 到 14 已满</span><span class="rp ref">平日参考：$1,867 / 2晚</span></div>
+        <div class="view-box">
+          <div class="vb-head">窗外真实 View · A+ 级 · 餐厅与客厅多扇落地海景框景</div>
+          <p>主屋 + 独立客屋组合，餐厅三连宽窗直看太平洋，带避风中庭花园、室外热浴缸与烧烤炉，距主楼极近。</p>
+        </div>
+        <div class="spec-grid">
+          <div class="wide"><span>床位与卫浴</span><b>3 卧 2 卫 · 1 King + 2 Queen（全成人大真床，最多 6 人）</b></div>
+          <div class="wide"><span>面积与位置</span><b>1,979 sq. ft. · 距主楼 1.7 英里 · 可带狗</b></div>
+          <div><span>室外热浴缸</span><b>有 ✓</b></div>
+          <div><span>3+ 成人真床</span><b>满足 ✓</b></div>
+        </div>
+        <div class="caveat-box"><b>实话提醒：</b>12 月周末已满，2 到 3 月工作日可订（约 $1,867 / 2晚）。</div>
+        <div class="card-cta">
+          <button type="button" class="btn-sec" onclick="openSrlImmerse('room-CLP')">沉浸模式看这套 ▸</button>
+          <a class="btn-pri" href="https://www.thesearanchlodge.com/lodging/clippers-reach" target="_blank" rel="noopener">官网介绍与预订 ↗</a>
+          <button type="button" class="btn-elim" onclick="eliminateSrlRoom('CLP', this)">淘汰</button>
+        </div>
+      </div>
+    </article>
+    <article class="room-card " id="room-GAL"
+      data-group="living"
+      data-wknd="0"
+      data-nextwknd="1"
+      data-holiday="1"
+      data-hottub="1"
+      data-adult3="1">
+      <div class="gal-col" data-gallery='[{&quot;src&quot;: &quot;assets/srl/GAL_0.jpg&quot;, &quot;cap&quot;: &quot;Galleons Point · 官方实拍图 1 / 7&quot;}, {&quot;src&quot;: &quot;assets/srl/GAL_2.jpg&quot;, &quot;cap&quot;: &quot;Galleons Point · 官方实拍图 2 / 7&quot;}, {&quot;src&quot;: &quot;assets/srl/GAL_3.jpg&quot;, &quot;cap&quot;: &quot;Galleons Point · 官方实拍图 3 / 7&quot;}, {&quot;src&quot;: &quot;assets/srl/GAL_4.jpg&quot;, &quot;cap&quot;: &quot;Galleons Point · 官方实拍图 4 / 7&quot;}, {&quot;src&quot;: &quot;assets/srl/GAL_1.jpg&quot;, &quot;cap&quot;: &quot;Galleons Point · 官方实拍图 5 / 7&quot;}, {&quot;src&quot;: &quot;assets/srl/GAL_5.jpg&quot;, &quot;cap&quot;: &quot;Galleons Point · 官方实拍图 6 / 7&quot;}, {&quot;src&quot;: &quot;assets/srl/GAL_6.jpg&quot;, &quot;cap&quot;: &quot;Galleons Point · 官方实拍图 7 / 7&quot;}]'>
+        <div class="hero-stage" onclick="openLightbox(this.parentElement, Number(this.dataset.idx||0))" data-idx="0" title="点击查看大图">
+          <img class="hero-img" src="assets/srl/GAL_0.jpg" alt="Galleons Point">
+          <span class="zoom-hint">点击看 2048px 大图 ⤢</span>
+          <span class="hero-cap">Galleons Point · 共 7 张高清实拍</span>
+        </div>
+        <div class="th-strip"><button type="button" class="th-btn active" data-src="assets/srl/GAL_0.jpg" data-cap="Galleons Point 实拍图 1" data-idx="0"><img src="assets/srl/GAL_0.jpg" alt="Galleons Point" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/GAL_2.jpg" data-cap="Galleons Point 实拍图 2" data-idx="1"><img src="assets/srl/GAL_2.jpg" alt="Galleons Point" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/GAL_3.jpg" data-cap="Galleons Point 实拍图 3" data-idx="2"><img src="assets/srl/GAL_3.jpg" alt="Galleons Point" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/GAL_4.jpg" data-cap="Galleons Point 实拍图 4" data-idx="3"><img src="assets/srl/GAL_4.jpg" alt="Galleons Point" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/GAL_1.jpg" data-cap="Galleons Point 实拍图 5" data-idx="4"><img src="assets/srl/GAL_1.jpg" alt="Galleons Point" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/GAL_5.jpg" data-cap="Galleons Point 实拍图 6" data-idx="5"><img src="assets/srl/GAL_5.jpg" alt="Galleons Point" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/GAL_6.jpg" data-cap="Galleons Point 实拍图 7" data-idx="6"><img src="assets/srl/GAL_6.jpg" alt="Galleons Point" loading="lazy"></button></div>
+      </div>
+      <div class="info-col">
+        <div class="card-top">
+          <span class="tier-pill home">全站海景天花板 · 1.5 英亩私密半岛</span>
+          <span class="code-tag">Sea Ranch Living 独栋 · GAL</span>
+        </div>
+        <h3>Galleons Point</h3>
+        <div class="arch-line">建筑背景：1967 年原版建筑 · 1969 年 AIA 建筑大奖</div>
+        <div class="rate-row"><span class="rp sold">本周末 12/12 到 14 已满</span><span class="rp ok">下周末 12/19 到 21：$2,983 / 2晚</span></div>
+        <div class="view-box">
+          <div class="vb-head">窗外真实 View · S+ 级 · 三面环海私密悬崖半岛</div>
+          <p>看实拍图 1 到 5：独占 1.5 英亩伸入太平洋的私人半岛！28 英尺挑高全红木大厅、厨房水槽直面海浪、连泡澡浴缸和室外热浴缸都直接俯瞰 Arch Rock 与黑沙滩日落。</p>
+        </div>
+        <div class="spec-grid">
+          <div class="wide"><span>床位与卫浴</span><b>4 卧 2 卫 · 2 King + 1 Queen + 2 上下铺（最多 8 人，限 12 岁以上）</b></div>
+          <div class="wide"><span>面积与位置</span><b>2,500+ sq. ft. · 步行 20 分钟到主楼（1.7 英里）</b></div>
+          <div><span>室外热浴缸</span><b>有 ✓</b></div>
+          <div><span>3+ 成人真床</span><b>满足 ✓</b></div>
+        </div>
+        <div class="caveat-box"><b>实话提醒：</b>极度紧俏（12 月与 1 到 3 月几乎全满，需提前数月预订），贴在这里作为 Sea Ranch 建筑海景的终极标杆。</div>
+        <div class="card-cta">
+          <button type="button" class="btn-sec" onclick="openSrlImmerse('room-GAL')">沉浸模式看这套 ▸</button>
+          <a class="btn-pri" href="https://www.thesearanchlodge.com/lodging/galleons-point" target="_blank" rel="noopener">官网介绍与预订 ↗</a>
+          <button type="button" class="btn-elim" onclick="eliminateSrlRoom('GAL', this)">淘汰</button>
+        </div>
+      </div>
+    </article>
+    <article class="room-card " id="room-TOP"
+      data-group="living"
+      data-wknd="0"
+      data-nextwknd="0"
+      data-holiday="0"
+      data-hottub="1"
+      data-adult3="1">
+      <div class="gal-col" data-gallery='[{&quot;src&quot;: &quot;assets/srl/TOP_0.jpg&quot;, &quot;cap&quot;: &quot;Top Mast · 官方实拍图 1 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/TOP_1.jpg&quot;, &quot;cap&quot;: &quot;Top Mast · 官方实拍图 2 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/TOP_2.jpg&quot;, &quot;cap&quot;: &quot;Top Mast · 官方实拍图 3 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/TOP_3.jpg&quot;, &quot;cap&quot;: &quot;Top Mast · 官方实拍图 4 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/TOP_4.jpg&quot;, &quot;cap&quot;: &quot;Top Mast · 官方实拍图 5 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/TOP_5.jpg&quot;, &quot;cap&quot;: &quot;Top Mast · 官方实拍图 6 / 6&quot;}]'>
+        <div class="hero-stage" onclick="openLightbox(this.parentElement, Number(this.dataset.idx||0))" data-idx="0" title="点击查看大图">
+          <img class="hero-img" src="assets/srl/TOP_0.jpg" alt="Top Mast">
+          <span class="zoom-hint">点击看 2048px 大图 ⤢</span>
+          <span class="hero-cap">Top Mast · 共 6 张高清实拍</span>
+        </div>
+        <div class="th-strip"><button type="button" class="th-btn active" data-src="assets/srl/TOP_0.jpg" data-cap="Top Mast 实拍图 1" data-idx="0"><img src="assets/srl/TOP_0.jpg" alt="Top Mast" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/TOP_1.jpg" data-cap="Top Mast 实拍图 2" data-idx="1"><img src="assets/srl/TOP_1.jpg" alt="Top Mast" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/TOP_2.jpg" data-cap="Top Mast 实拍图 3" data-idx="2"><img src="assets/srl/TOP_2.jpg" alt="Top Mast" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/TOP_3.jpg" data-cap="Top Mast 实拍图 4" data-idx="3"><img src="assets/srl/TOP_3.jpg" alt="Top Mast" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/TOP_4.jpg" data-cap="Top Mast 实拍图 5" data-idx="4"><img src="assets/srl/TOP_4.jpg" alt="Top Mast" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/TOP_5.jpg" data-cap="Top Mast 实拍图 6" data-idx="5"><img src="assets/srl/TOP_5.jpg" alt="Top Mast" loading="lazy"></button></div>
+      </div>
+      <div class="info-col">
+        <div class="card-top">
+          <span class="tier-pill home">极简黑木海景宅 · 3 大床 + 热浴缸</span>
+          <span class="code-tag">Sea Ranch Living 独栋 · TOP</span>
+        </div>
+        <h3>Top Mast</h3>
+        <div class="arch-line">建筑背景：翻新深色现代海景木屋</div>
+        <div class="rate-row"><span class="rp sold">本周末 12/12 到 14 已满</span><span class="rp ref">平日参考：$1,820 / 2晚</span></div>
+        <div class="view-box">
+          <div class="vb-head">窗外真实 View · A+ 级 · 宽阔落地窗海景</div>
+          <p>挑高开阔大窗框出海景与松林，配私密热浴缸、EV 充电，距主楼仅 1.9 英里且可带狗。</p>
+        </div>
+        <div class="spec-grid">
+          <div class="wide"><span>床位与卫浴</span><b>3 卧 2 卫 · 2 King + 1 Queen（全大真床，最多 6 人）</b></div>
+          <div class="wide"><span>面积与位置</span><b>2,215 sq. ft. · 距主楼 1.9 英里</b></div>
+          <div><span>室外热浴缸</span><b>有 ✓</b></div>
+          <div><span>3+ 成人真床</span><b>满足 ✓</b></div>
+        </div>
+        <div class="caveat-box"><b>实话提醒：</b>12 月周末已满，2 月周末约 $2,055 / 2晚。</div>
+        <div class="card-cta">
+          <button type="button" class="btn-sec" onclick="openSrlImmerse('room-TOP')">沉浸模式看这套 ▸</button>
+          <a class="btn-pri" href="https://www.thesearanchlodge.com/lodging/top-mast" target="_blank" rel="noopener">官网介绍与预订 ↗</a>
+          <button type="button" class="btn-elim" onclick="eliminateSrlRoom('TOP', this)">淘汰</button>
+        </div>
+      </div>
+    </article>
+    <article class="room-card is-highlight" id="room-SMH"
+      data-group="living"
+      data-wknd="1"
+      data-nextwknd="1"
+      data-holiday="1"
+      data-hottub="1"
+      data-adult3="1">
+      <div class="gal-col" data-gallery='[{&quot;src&quot;: &quot;assets/srl/SMH_2.jpg&quot;, &quot;cap&quot;: &quot;Spring Meadow · 官方实拍图 1 / 7&quot;}, {&quot;src&quot;: &quot;assets/srl/SMH_3.jpg&quot;, &quot;cap&quot;: &quot;Spring Meadow · 官方实拍图 2 / 7&quot;}, {&quot;src&quot;: &quot;assets/srl/SMH_4.jpg&quot;, &quot;cap&quot;: &quot;Spring Meadow · 官方实拍图 3 / 7&quot;}, {&quot;src&quot;: &quot;assets/srl/SMH_5.jpg&quot;, &quot;cap&quot;: &quot;Spring Meadow · 官方实拍图 4 / 7&quot;}, {&quot;src&quot;: &quot;assets/srl/SMH_7.jpg&quot;, &quot;cap&quot;: &quot;Spring Meadow · 官方实拍图 5 / 7&quot;}, {&quot;src&quot;: &quot;assets/srl/SMH_1.jpg&quot;, &quot;cap&quot;: &quot;Spring Meadow · 官方实拍图 6 / 7&quot;}, {&quot;src&quot;: &quot;assets/srl/SMH_0.jpg&quot;, &quot;cap&quot;: &quot;Spring Meadow · 官方实拍图 7 / 7&quot;}]'>
+        <div class="hero-stage" onclick="openLightbox(this.parentElement, Number(this.dataset.idx||0))" data-idx="0" title="点击查看大图">
+          <img class="hero-img" src="assets/srl/SMH_2.jpg" alt="Spring Meadow">
+          <span class="zoom-hint">点击看 2048px 大图 ⤢</span>
+          <span class="hero-cap">Spring Meadow · 共 7 张高清实拍</span>
+        </div>
+        <div class="th-strip"><button type="button" class="th-btn active" data-src="assets/srl/SMH_2.jpg" data-cap="Spring Meadow 实拍图 1" data-idx="0"><img src="assets/srl/SMH_2.jpg" alt="Spring Meadow" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/SMH_3.jpg" data-cap="Spring Meadow 实拍图 2" data-idx="1"><img src="assets/srl/SMH_3.jpg" alt="Spring Meadow" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/SMH_4.jpg" data-cap="Spring Meadow 实拍图 3" data-idx="2"><img src="assets/srl/SMH_4.jpg" alt="Spring Meadow" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/SMH_5.jpg" data-cap="Spring Meadow 实拍图 4" data-idx="3"><img src="assets/srl/SMH_5.jpg" alt="Spring Meadow" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/SMH_7.jpg" data-cap="Spring Meadow 实拍图 5" data-idx="4"><img src="assets/srl/SMH_7.jpg" alt="Spring Meadow" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/SMH_1.jpg" data-cap="Spring Meadow 实拍图 6" data-idx="5"><img src="assets/srl/SMH_1.jpg" alt="Spring Meadow" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/SMH_0.jpg" data-cap="Spring Meadow 实拍图 7" data-idx="6"><img src="assets/srl/SMH_0.jpg" alt="Spring Meadow" loading="lazy"></button></div>
+      </div>
+      <div class="info-col">
+        <div class="card-top">
+          <span class="tier-pill open-now">本周末周五到周一 12/11 到 14 可订 · 3 大真床 + 180° 海景热浴缸</span>
+          <span class="code-tag">Sea Ranch Living 独栋 · SMH</span>
+        </div>
+        <h3>Spring Meadow</h3>
+        <div class="arch-line">建筑背景：Buzz Yudell（Moore Ruble Yudell 事务所）设计</div>
+        <div class="rate-row"><span class="rp sold">本周末 12/12 到 14 已满</span><span class="rp open">本周末 12/11 到 14：$3,270 / 3晚</span><span class="rp ok">下周末 12/19 到 21：$2,337 / 2晚</span><span class="rp ref">平日参考：$1,867 / 2晚</span></div>
+        <div class="view-box">
+          <div class="vb-head">窗外真实 View · S 级 · 山脊 180° 草原 + 太平洋全景</div>
+          <p>看实拍图 1 到 3：三扇巨幅推拉玻璃门拉开就是 180° 太平洋与草甸全景！室外雪松淋浴 + 露台热浴缸直接正对大海，卧室旁还有海景软垫读书飘窗。</p>
+        </div>
+        <div class="spec-grid">
+          <div class="wide"><span>床位与卫浴</span><b>2 卧 2 卫 · 1 King + 2 Queen（3 张全成人大真床，最多 6 人）</b></div>
+          <div class="wide"><span>面积与位置</span><b>1,858 sq. ft. · 距主楼 3.0 英里 · 巨型石壁炉</b></div>
+          <div><span>室外热浴缸</span><b>有 ✓</b></div>
+          <div><span>3+ 成人真床</span><b>满足 ✓</b></div>
+        </div>
+        <div class="caveat-box"><b>实话提醒：</b>本周末需要周五 12/11 到周一 12/14 连住 3 晚（$3,270 全含税）；如果预算够又想住 Sea Ranch Lodge 官方体系且满足 3 张成人大床 + 海景热浴缸，它是这周末全站最强解。</div>
+        <div class="card-cta">
+          <button type="button" class="btn-sec" onclick="openSrlImmerse('room-SMH')">沉浸模式看这套 ▸</button>
+          <a class="btn-pri" href="https://www.thesearanchlodge.com/lodging/spring-meadow" target="_blank" rel="noopener">官网介绍与预订 ↗</a>
+          <button type="button" class="btn-elim" onclick="eliminateSrlRoom('SMH', this)">淘汰</button>
+        </div>
+      </div>
+    </article>
+    <article class="room-card " id="room-DEF"
+      data-group="living"
+      data-wknd="0"
+      data-nextwknd="1"
+      data-holiday="1"
+      data-hottub="1"
+      data-adult3="1">
+      <div class="gal-col" data-gallery='[{&quot;src&quot;: &quot;assets/srl/DEF_0.jpg&quot;, &quot;cap&quot;: &quot;Deerfield · 官方实拍图 1 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/DEF_1.jpg&quot;, &quot;cap&quot;: &quot;Deerfield · 官方实拍图 2 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/DEF_2.jpg&quot;, &quot;cap&quot;: &quot;Deerfield · 官方实拍图 3 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/DEF_3.jpg&quot;, &quot;cap&quot;: &quot;Deerfield · 官方实拍图 4 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/DEF_4.jpg&quot;, &quot;cap&quot;: &quot;Deerfield · 官方实拍图 5 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/DEF_5.jpg&quot;, &quot;cap&quot;: &quot;Deerfield · 官方实拍图 6 / 6&quot;}]'>
+        <div class="hero-stage" onclick="openLightbox(this.parentElement, Number(this.dataset.idx||0))" data-idx="0" title="点击查看大图">
+          <img class="hero-img" src="assets/srl/DEF_0.jpg" alt="Deerfield">
+          <span class="zoom-hint">点击看 2048px 大图 ⤢</span>
+          <span class="hero-cap">Deerfield · 共 6 张高清实拍</span>
+        </div>
+        <div class="th-strip"><button type="button" class="th-btn active" data-src="assets/srl/DEF_0.jpg" data-cap="Deerfield 实拍图 1" data-idx="0"><img src="assets/srl/DEF_0.jpg" alt="Deerfield" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/DEF_1.jpg" data-cap="Deerfield 实拍图 2" data-idx="1"><img src="assets/srl/DEF_1.jpg" alt="Deerfield" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/DEF_2.jpg" data-cap="Deerfield 实拍图 3" data-idx="2"><img src="assets/srl/DEF_2.jpg" alt="Deerfield" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/DEF_3.jpg" data-cap="Deerfield 实拍图 4" data-idx="3"><img src="assets/srl/DEF_3.jpg" alt="Deerfield" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/DEF_4.jpg" data-cap="Deerfield 实拍图 5" data-idx="4"><img src="assets/srl/DEF_4.jpg" alt="Deerfield" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/DEF_5.jpg" data-cap="Deerfield 实拍图 6" data-idx="5"><img src="assets/srl/DEF_5.jpg" alt="Deerfield" loading="lazy"></button></div>
+      </div>
+      <div class="info-col">
+        <div class="card-top">
+          <span class="tier-pill home">三层林坡海景宅 · 下沉热浴缸露台</span>
+          <span class="code-tag">Sea Ranch Living 独栋 · DEF</span>
+        </div>
+        <h3>Deerfield</h3>
+        <div class="arch-line">建筑背景：错层三层结构 Sea Ranch 坡地宅</div>
+        <div class="rate-row"><span class="rp sold">本周末 12/12 到 14 已满</span><span class="rp ok">下周末 12/19 到 21：$1,984 / 2晚</span><span class="rp ref">平日参考：$1,573 / 2晚</span></div>
+        <div class="view-box">
+          <div class="vb-head">窗外真实 View · A 级 · 树梢间远眺太平洋海景</div>
+          <p>客厅直连海景露台并下通独立热浴缸平台，卧室分处不同楼层，隐私感很好。</p>
+        </div>
+        <div class="spec-grid">
+          <div class="wide"><span>床位与卫浴</span><b>2 卧 2.5 卫 · 1 King + 2 Queen（3 张真床，最多 6 人）</b></div>
+          <div class="wide"><span>面积与位置</span><b>1,706 sq. ft. · 距主楼 3.2 英里 · 壁炉</b></div>
+          <div><span>室外热浴缸</span><b>有 ✓</b></div>
+          <div><span>3+ 成人真床</span><b>满足 ✓</b></div>
+        </div>
+        <div class="caveat-box"><b>实话提醒：</b>12/15 到 17 工作日有空（$1,573 / 2晚），2 月周末约 $2,008 / 2晚。</div>
+        <div class="card-cta">
+          <button type="button" class="btn-sec" onclick="openSrlImmerse('room-DEF')">沉浸模式看这套 ▸</button>
+          <a class="btn-pri" href="https://www.thesearanchlodge.com/lodging/deerfield" target="_blank" rel="noopener">官网介绍与预订 ↗</a>
+          <button type="button" class="btn-elim" onclick="eliminateSrlRoom('DEF', this)">淘汰</button>
+        </div>
+      </div>
+    </article>
+    <article class="room-card " id="room-TGB"
+      data-group="living"
+      data-wknd="0"
+      data-nextwknd="1"
+      data-holiday="1"
+      data-hottub="1"
+      data-adult3="0">
+      <div class="gal-col" data-gallery='[{&quot;src&quot;: &quot;assets/srl/TGB_0.jpg&quot;, &quot;cap&quot;: &quot;Three Gables · 官方实拍图 1 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/TGB_1.jpg&quot;, &quot;cap&quot;: &quot;Three Gables · 官方实拍图 2 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/TGB_2.jpg&quot;, &quot;cap&quot;: &quot;Three Gables · 官方实拍图 3 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/TGB_3.jpg&quot;, &quot;cap&quot;: &quot;Three Gables · 官方实拍图 4 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/TGB_4.jpg&quot;, &quot;cap&quot;: &quot;Three Gables · 官方实拍图 5 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/TGB_5.jpg&quot;, &quot;cap&quot;: &quot;Three Gables · 官方实拍图 6 / 6&quot;}]'>
+        <div class="hero-stage" onclick="openLightbox(this.parentElement, Number(this.dataset.idx||0))" data-idx="0" title="点击查看大图">
+          <img class="hero-img" src="assets/srl/TGB_0.jpg" alt="Three Gables">
+          <span class="zoom-hint">点击看 2048px 大图 ⤢</span>
+          <span class="hero-cap">Three Gables · 共 6 张高清实拍</span>
+        </div>
+        <div class="th-strip"><button type="button" class="th-btn active" data-src="assets/srl/TGB_0.jpg" data-cap="Three Gables 实拍图 1" data-idx="0"><img src="assets/srl/TGB_0.jpg" alt="Three Gables" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/TGB_1.jpg" data-cap="Three Gables 实拍图 2" data-idx="1"><img src="assets/srl/TGB_1.jpg" alt="Three Gables" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/TGB_2.jpg" data-cap="Three Gables 实拍图 3" data-idx="2"><img src="assets/srl/TGB_2.jpg" alt="Three Gables" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/TGB_3.jpg" data-cap="Three Gables 实拍图 4" data-idx="3"><img src="assets/srl/TGB_3.jpg" alt="Three Gables" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/TGB_4.jpg" data-cap="Three Gables 实拍图 5" data-idx="4"><img src="assets/srl/TGB_4.jpg" alt="Three Gables" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/TGB_5.jpg" data-cap="Three Gables 实拍图 6" data-idx="5"><img src="assets/srl/TGB_5.jpg" alt="Three Gables" loading="lazy"></button></div>
+      </div>
+      <div class="info-col">
+        <div class="card-top">
+          <span class="tier-pill home">一英亩私密转角庄园 · 现代艺术风</span>
+          <span class="code-tag">Sea Ranch Living 独栋 · TGB</span>
+        </div>
+        <h3>Three Gables</h3>
+        <div class="arch-line">建筑背景：三尖顶现代翻新海景庄园</div>
+        <div class="rate-row"><span class="rp sold">本周末 12/12 到 14 已满</span><span class="rp ok">下周末 12/19 到 21：$2,630 / 2晚</span><span class="rp ref">平日参考：$2,219 / 2晚</span></div>
+        <div class="view-box">
+          <div class="vb-head">窗外真实 View · A 级 · 广阔草甸与太平洋远景</div>
+          <p>1 英亩独立转角地块，三组标志性斜顶采光窗与现代艺廊感室内软装，配热浴缸与 EV 充电。</p>
+        </div>
+        <div class="spec-grid">
+          <div class="wide"><span>床位与卫浴</span><b>2 卧 2 到 3 卫 · 1 King + 1 Queen（最多 4 人）</b></div>
+          <div class="wide"><span>面积与位置</span><b>1,818 sq. ft. · 距主楼 3.2 英里</b></div>
+          <div><span>室外热浴缸</span><b>有 ✓</b></div>
+          <div><span>3+ 成人真床</span><b>不足 3 张成人真床</b></div>
+        </div>
+        <div class="caveat-box"><b>实话提醒：</b>仅 2 张床（最多 4 人），12/15 到 17 工作日及 2 月周末约 $2,219 / 2晚。</div>
+        <div class="card-cta">
+          <button type="button" class="btn-sec" onclick="openSrlImmerse('room-TGB')">沉浸模式看这套 ▸</button>
+          <a class="btn-pri" href="https://www.thesearanchlodge.com/lodging/three-gables" target="_blank" rel="noopener">官网介绍与预订 ↗</a>
+          <button type="button" class="btn-elim" onclick="eliminateSrlRoom('TGB', this)">淘汰</button>
+        </div>
+      </div>
+    </article>
+    <article class="room-card " id="room-RRC"
+      data-group="living"
+      data-wknd="0"
+      data-nextwknd="0"
+      data-holiday="0"
+      data-hottub="0"
+      data-adult3="0">
+      <div class="gal-col" data-gallery='[{&quot;src&quot;: &quot;assets/srl/RRC_0.jpg&quot;, &quot;cap&quot;: &quot;Redwood Rise Cabin · 官方实拍图 1 / 5&quot;}, {&quot;src&quot;: &quot;assets/srl/RRC_1.jpg&quot;, &quot;cap&quot;: &quot;Redwood Rise Cabin · 官方实拍图 2 / 5&quot;}, {&quot;src&quot;: &quot;assets/srl/RRC_2.jpg&quot;, &quot;cap&quot;: &quot;Redwood Rise Cabin · 官方实拍图 3 / 5&quot;}, {&quot;src&quot;: &quot;assets/srl/RRC_3.jpg&quot;, &quot;cap&quot;: &quot;Redwood Rise Cabin · 官方实拍图 4 / 5&quot;}, {&quot;src&quot;: &quot;assets/srl/RRC_4.jpg&quot;, &quot;cap&quot;: &quot;Redwood Rise Cabin · 官方实拍图 5 / 5&quot;}]'>
+        <div class="hero-stage" onclick="openLightbox(this.parentElement, Number(this.dataset.idx||0))" data-idx="0" title="点击查看大图">
+          <img class="hero-img" src="assets/srl/RRC_0.jpg" alt="Redwood Rise Cabin">
+          <span class="zoom-hint">点击看 2048px 大图 ⤢</span>
+          <span class="hero-cap">Redwood Rise Cabin · 共 5 张高清实拍</span>
+        </div>
+        <div class="th-strip"><button type="button" class="th-btn active" data-src="assets/srl/RRC_0.jpg" data-cap="Redwood Rise Cabin 实拍图 1" data-idx="0"><img src="assets/srl/RRC_0.jpg" alt="Redwood Rise Cabin" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/RRC_1.jpg" data-cap="Redwood Rise Cabin 实拍图 2" data-idx="1"><img src="assets/srl/RRC_1.jpg" alt="Redwood Rise Cabin" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/RRC_2.jpg" data-cap="Redwood Rise Cabin 实拍图 3" data-idx="2"><img src="assets/srl/RRC_2.jpg" alt="Redwood Rise Cabin" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/RRC_3.jpg" data-cap="Redwood Rise Cabin 实拍图 4" data-idx="3"><img src="assets/srl/RRC_3.jpg" alt="Redwood Rise Cabin" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/RRC_4.jpg" data-cap="Redwood Rise Cabin 实拍图 5" data-idx="4"><img src="assets/srl/RRC_4.jpg" alt="Redwood Rise Cabin" loading="lazy"></button></div>
+      </div>
+      <div class="info-col">
+        <div class="card-top">
+          <span class="tier-pill home">Obie Bowman 极简红木双人小屋 · 门槛最低</span>
+          <span class="code-tag">Sea Ranch Living 独栋 · RRC</span>
+        </div>
+        <h3>Redwood Rise Cabin</h3>
+        <div class="arch-line">建筑背景：Obie Bowman 设计 Walk-In Cabin</div>
+        <div class="rate-row"><span class="rp sold">本周末 12/12 到 14 已满</span><span class="rp ref">平日参考：$1,279 / 2晚</span></div>
+        <div class="view-box">
+          <div class="vb-head">窗外真实 View · 森林 A 级 · 古红木与蕨类林间窗景</div>
+          <p>654 sq. ft. 极简微型红木屋，阁楼大床 + 真木壁炉，四面大窗都被高大红木包围。</p>
+        </div>
+        <div class="spec-grid">
+          <div class="wide"><span>床位与卫浴</span><b>1 卧阁楼 1 卫 · 1 Queen Bed（最多 2 人）</b></div>
+          <div class="wide"><span>面积与位置</span><b>654 sq. ft. · 距主楼 3.8 英里 · 需步行入林</b></div>
+          <div><span>室外热浴缸</span><b>无</b></div>
+          <div><span>3+ 成人真床</span><b>不足 3 张成人真床</b></div>
+        </div>
+        <div class="caveat-box"><b>实话提醒：</b>仅 1 张床适合 2 人，需步行入林，无热浴缸；全 Sea Ranch Living 价格最亲民（平日 $1,279 / 2晚，2 月周末 $1,514 / 2晚）。</div>
+        <div class="card-cta">
+          <button type="button" class="btn-sec" onclick="openSrlImmerse('room-RRC')">沉浸模式看这套 ▸</button>
+          <a class="btn-pri" href="https://www.thesearanchlodge.com/lodging/redwood-rise" target="_blank" rel="noopener">官网介绍与预订 ↗</a>
+          <button type="button" class="btn-elim" onclick="eliminateSrlRoom('RRC', this)">淘汰</button>
+        </div>
+      </div>
+    </article>
+    <article class="room-card is-highlight" id="room-WFW"
+      data-group="living"
+      data-wknd="1"
+      data-nextwknd="1"
+      data-holiday="1"
+      data-hottub="1"
+      data-adult3="0">
+      <div class="gal-col" data-gallery='[{&quot;src&quot;: &quot;assets/srl/WFW_0.jpg&quot;, &quot;cap&quot;: &quot;White Fir Wood · 官方实拍图 1 / 7&quot;}, {&quot;src&quot;: &quot;assets/srl/WFW_6.jpg&quot;, &quot;cap&quot;: &quot;White Fir Wood · 官方实拍图 2 / 7&quot;}, {&quot;src&quot;: &quot;assets/srl/WFW_4.jpg&quot;, &quot;cap&quot;: &quot;White Fir Wood · 官方实拍图 3 / 7&quot;}, {&quot;src&quot;: &quot;assets/srl/WFW_3.jpg&quot;, &quot;cap&quot;: &quot;White Fir Wood · 官方实拍图 4 / 7&quot;}, {&quot;src&quot;: &quot;assets/srl/WFW_2.jpg&quot;, &quot;cap&quot;: &quot;White Fir Wood · 官方实拍图 5 / 7&quot;}, {&quot;src&quot;: &quot;assets/srl/WFW_7.jpg&quot;, &quot;cap&quot;: &quot;White Fir Wood · 官方实拍图 6 / 7&quot;}, {&quot;src&quot;: &quot;assets/srl/WFW_1.jpg&quot;, &quot;cap&quot;: &quot;White Fir Wood · 官方实拍图 7 / 7&quot;}]'>
+        <div class="hero-stage" onclick="openLightbox(this.parentElement, Number(this.dataset.idx||0))" data-idx="0" title="点击查看大图">
+          <img class="hero-img" src="assets/srl/WFW_0.jpg" alt="White Fir Wood">
+          <span class="zoom-hint">点击看 2048px 大图 ⤢</span>
+          <span class="hero-cap">White Fir Wood · 共 7 张高清实拍</span>
+        </div>
+        <div class="th-strip"><button type="button" class="th-btn active" data-src="assets/srl/WFW_0.jpg" data-cap="White Fir Wood 实拍图 1" data-idx="0"><img src="assets/srl/WFW_0.jpg" alt="White Fir Wood" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/WFW_6.jpg" data-cap="White Fir Wood 实拍图 2" data-idx="1"><img src="assets/srl/WFW_6.jpg" alt="White Fir Wood" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/WFW_4.jpg" data-cap="White Fir Wood 实拍图 3" data-idx="2"><img src="assets/srl/WFW_4.jpg" alt="White Fir Wood" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/WFW_3.jpg" data-cap="White Fir Wood 实拍图 4" data-idx="3"><img src="assets/srl/WFW_3.jpg" alt="White Fir Wood" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/WFW_2.jpg" data-cap="White Fir Wood 实拍图 5" data-idx="4"><img src="assets/srl/WFW_2.jpg" alt="White Fir Wood" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/WFW_7.jpg" data-cap="White Fir Wood 实拍图 6" data-idx="5"><img src="assets/srl/WFW_7.jpg" alt="White Fir Wood" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/WFW_1.jpg" data-cap="White Fir Wood 实拍图 7" data-idx="6"><img src="assets/srl/WFW_1.jpg" alt="White Fir Wood" loading="lazy"></button></div>
+      </div>
+      <div class="info-col">
+        <div class="card-top">
+          <span class="tier-pill open-now">本周末 &amp; 下周末可订 · 大师原宅 + 雪松热浴缸</span>
+          <span class="code-tag">Sea Ranch Living 独栋 · WFW</span>
+        </div>
+        <h3>White Fir Wood</h3>
+        <div class="arch-line">建筑背景：William Turnbull（Sea Ranch 创始元老级建筑师）原版 Cluster House</div>
+        <div class="rate-row"><span class="rp open">本周末 12/12 到 14：$2,161 / 2晚</span><span class="rp ok">下周末 12/19 到 21：$2,337 / 2晚</span><span class="rp ref">平日参考：$1,926 / 2晚</span></div>
+        <div class="view-box">
+          <div class="vb-head">窗外真实 View · A 级 · 金色原生草甸 + 远眺太平洋地平线</div>
+          <p>看实拍图 1：大片落地玻璃直面宁静开阔的金色草甸，远方框出一线太平洋海平线；重点是原木露台里嵌入了一口圆形雪松热浴缸，傍晚泡汤看草原日落氛围感封神。</p>
+        </div>
+        <div class="spec-grid">
+          <div class="wide"><span>床位与卫浴</span><b>2 卧 · 2 张 Queen 大床 · 2 卫（最多 4 人）</b></div>
+          <div class="wide"><span>面积与位置</span><b>经典原版尺度 · 距主楼 3.9 英里 · 无电视（Sonos 音响）</b></div>
+          <div><span>室外热浴缸</span><b>有 ✓</b></div>
+          <div><span>3+ 成人真床</span><b>不足 3 张成人真床</b></div>
+        </div>
+        <div class="caveat-box"><b>实话提醒：</b>只有 2 张 Queen 床（没有第 3 张床），而且不是紧贴浪花的悬崖海景，属于草甸静谧 + 建筑博物馆级质感路线。</div>
+        <div class="card-cta">
+          <button type="button" class="btn-sec" onclick="openSrlImmerse('room-WFW')">沉浸模式看这套 ▸</button>
+          <a class="btn-pri" href="https://www.thesearanchlodge.com/lodging/white-fir-wood" target="_blank" rel="noopener">官网介绍与预订 ↗</a>
+          <button type="button" class="btn-elim" onclick="eliminateSrlRoom('WFW', this)">淘汰</button>
+        </div>
+      </div>
+    </article>
+    <article class="room-card " id="room-CED"
+      data-group="living"
+      data-wknd="0"
+      data-nextwknd="1"
+      data-holiday="1"
+      data-hottub="0"
+      data-adult3="0">
+      <div class="gal-col" data-gallery='[{&quot;src&quot;: &quot;assets/srl/CED_0.jpg&quot;, &quot;cap&quot;: &quot;Cedar + Skye · 官方实拍图 1 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/CED_1.jpg&quot;, &quot;cap&quot;: &quot;Cedar + Skye · 官方实拍图 2 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/CED_2.jpg&quot;, &quot;cap&quot;: &quot;Cedar + Skye · 官方实拍图 3 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/CED_3.jpg&quot;, &quot;cap&quot;: &quot;Cedar + Skye · 官方实拍图 4 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/CED_4.jpg&quot;, &quot;cap&quot;: &quot;Cedar + Skye · 官方实拍图 5 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/CED_5.jpg&quot;, &quot;cap&quot;: &quot;Cedar + Skye · 官方实拍图 6 / 6&quot;}]'>
+        <div class="hero-stage" onclick="openLightbox(this.parentElement, Number(this.dataset.idx||0))" data-idx="0" title="点击查看大图">
+          <img class="hero-img" src="assets/srl/CED_0.jpg" alt="Cedar + Skye">
+          <span class="zoom-hint">点击看 2048px 大图 ⤢</span>
+          <span class="hero-cap">Cedar + Skye · 共 6 张高清实拍</span>
+        </div>
+        <div class="th-strip"><button type="button" class="th-btn active" data-src="assets/srl/CED_0.jpg" data-cap="Cedar + Skye 实拍图 1" data-idx="0"><img src="assets/srl/CED_0.jpg" alt="Cedar + Skye" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/CED_1.jpg" data-cap="Cedar + Skye 实拍图 2" data-idx="1"><img src="assets/srl/CED_1.jpg" alt="Cedar + Skye" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/CED_2.jpg" data-cap="Cedar + Skye 实拍图 3" data-idx="2"><img src="assets/srl/CED_2.jpg" alt="Cedar + Skye" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/CED_3.jpg" data-cap="Cedar + Skye 实拍图 4" data-idx="3"><img src="assets/srl/CED_3.jpg" alt="Cedar + Skye" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/CED_4.jpg" data-cap="Cedar + Skye 实拍图 5" data-idx="4"><img src="assets/srl/CED_4.jpg" alt="Cedar + Skye" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/CED_5.jpg" data-cap="Cedar + Skye 实拍图 6" data-idx="5"><img src="assets/srl/CED_5.jpg" alt="Cedar + Skye" loading="lazy"></button></div>
+      </div>
+      <div class="info-col">
+        <div class="card-top">
+          <span class="tier-pill home">25 英尺挑高森林浴现代木屋 · 情侣私密</span>
+          <span class="code-tag">Sea Ranch Living 独栋 · CED</span>
+        </div>
+        <h3>Cedar + Skye</h3>
+        <div class="arch-line">建筑背景：Ralph Matheson 建筑师设计</div>
+        <div class="rate-row"><span class="rp sold">本周末 12/12 到 14 已满</span><span class="rp ok">下周末 12/19 到 21：$1,890 / 2晚</span><span class="rp ref">平日参考：$1,773 / 2晚</span></div>
+        <div class="view-box">
+          <div class="vb-head">窗外真实 View · 森林 A+ 级 · 25 英尺玻璃幕墙 + 观星天窗</div>
+          <p>主打日式森林浴（Shinrin-yoku），尽头路极度静谧，客厅 25 英尺高挑玻璃窗与主卧观星天窗直望树冠。</p>
+        </div>
+        <div class="spec-grid">
+          <div class="wide"><span>床位与卫浴</span><b>1 卧 1.5 卫 · 1 Queen Bed（最多 2 人）</b></div>
+          <div class="wide"><span>面积与位置</span><b>1,000 sq. ft. · 距主楼 3.9 英里 · 壁炉</b></div>
+          <div><span>室外热浴缸</span><b>无</b></div>
+          <div><span>3+ 成人真床</span><b>不足 3 张成人真床</b></div>
+        </div>
+        <div class="caveat-box"><b>实话提醒：</b>仅适合 2 人，纯森林景观无热浴缸；12/15 到 17 平日 $1,773 / 2晚。</div>
+        <div class="card-cta">
+          <button type="button" class="btn-sec" onclick="openSrlImmerse('room-CED')">沉浸模式看这套 ▸</button>
+          <a class="btn-pri" href="https://www.thesearanchlodge.com/lodging/cedar-skye" target="_blank" rel="noopener">官网介绍与预订 ↗</a>
+          <button type="button" class="btn-elim" onclick="eliminateSrlRoom('CED', this)">淘汰</button>
+        </div>
+      </div>
+    </article>
+    <article class="room-card " id="room-WIC"
+      data-group="living"
+      data-wknd="0"
+      data-nextwknd="1"
+      data-holiday="1"
+      data-hottub="0"
+      data-adult3="0">
+      <div class="gal-col" data-gallery='[{&quot;src&quot;: &quot;assets/srl/WIC_0.jpg&quot;, &quot;cap&quot;: &quot;Walk-In Cabin · 官方实拍图 1 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/WIC_1.jpg&quot;, &quot;cap&quot;: &quot;Walk-In Cabin · 官方实拍图 2 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/WIC_2.jpg&quot;, &quot;cap&quot;: &quot;Walk-In Cabin · 官方实拍图 3 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/WIC_3.jpg&quot;, &quot;cap&quot;: &quot;Walk-In Cabin · 官方实拍图 4 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/WIC_4.jpg&quot;, &quot;cap&quot;: &quot;Walk-In Cabin · 官方实拍图 5 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/WIC_5.jpg&quot;, &quot;cap&quot;: &quot;Walk-In Cabin · 官方实拍图 6 / 6&quot;}]'>
+        <div class="hero-stage" onclick="openLightbox(this.parentElement, Number(this.dataset.idx||0))" data-idx="0" title="点击查看大图">
+          <img class="hero-img" src="assets/srl/WIC_0.jpg" alt="Walk-In Cabin">
+          <span class="zoom-hint">点击看 2048px 大图 ⤢</span>
+          <span class="hero-cap">Walk-In Cabin · 共 6 张高清实拍</span>
+        </div>
+        <div class="th-strip"><button type="button" class="th-btn active" data-src="assets/srl/WIC_0.jpg" data-cap="Walk-In Cabin 实拍图 1" data-idx="0"><img src="assets/srl/WIC_0.jpg" alt="Walk-In Cabin" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/WIC_1.jpg" data-cap="Walk-In Cabin 实拍图 2" data-idx="1"><img src="assets/srl/WIC_1.jpg" alt="Walk-In Cabin" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/WIC_2.jpg" data-cap="Walk-In Cabin 实拍图 3" data-idx="2"><img src="assets/srl/WIC_2.jpg" alt="Walk-In Cabin" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/WIC_3.jpg" data-cap="Walk-In Cabin 实拍图 4" data-idx="3"><img src="assets/srl/WIC_3.jpg" alt="Walk-In Cabin" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/WIC_4.jpg" data-cap="Walk-In Cabin 实拍图 5" data-idx="4"><img src="assets/srl/WIC_4.jpg" alt="Walk-In Cabin" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/WIC_5.jpg" data-cap="Walk-In Cabin 实拍图 6" data-idx="5"><img src="assets/srl/WIC_5.jpg" alt="Walk-In Cabin" loading="lazy"></button></div>
+      </div>
+      <div class="info-col">
+        <div class="card-top">
+          <span class="tier-pill home">Obie Bowman 传奇步行入林木屋 · 日式深泡浴缸</span>
+          <span class="code-tag">Sea Ranch Living 独栋 · WIC</span>
+        </div>
+        <h3>Walk-In Cabin</h3>
+        <div class="arch-line">建筑背景：Obie Bowman 设计（景观大师 Lawrence Halprin 盛赞为全区最佳作品之一）</div>
+        <div class="rate-row"><span class="rp sold">本周末 12/12 到 14 已满</span><span class="rp ok">下周末 12/19 到 21：$1,808 / 2晚</span><span class="rp ref">平日参考：$1,397 / 2晚</span></div>
+        <div class="view-box">
+          <div class="vb-head">窗外真实 View · 森林 A+ 级 · 需从停车场步行入林，隐世红木树冠</div>
+          <p>真正的「步行入林木屋」，把奢华 Glamping 与大师建筑融合，翻新浴室里居然配了日式深泡浴缸（Japanese-style soaking tub）！</p>
+        </div>
+        <div class="spec-grid">
+          <div class="wide"><span>床位与卫浴</span><b>2 卧 2 卫 · 2 Queen + 2 小床（最多 6 人）</b></div>
+          <div class="wide"><span>面积与位置</span><b>939 sq. ft. · 距主楼 4.0 英里 · 壁炉</b></div>
+          <div><span>室外热浴缸</span><b>无</b></div>
+          <div><span>3+ 成人真床</span><b>不足 3 张成人真床</b></div>
+        </div>
+        <div class="caveat-box"><b>实话提醒：</b>需提行李走一小段林间步道进屋，纯森林景无室外热浴缸；12/15 到 17 平日 $1,397 / 2晚，2 月周末 $1,632 / 2晚。</div>
+        <div class="card-cta">
+          <button type="button" class="btn-sec" onclick="openSrlImmerse('room-WIC')">沉浸模式看这套 ▸</button>
+          <a class="btn-pri" href="https://www.thesearanchlodge.com/lodging/walk-in-cabin" target="_blank" rel="noopener">官网介绍与预订 ↗</a>
+          <button type="button" class="btn-elim" onclick="eliminateSrlRoom('WIC', this)">淘汰</button>
+        </div>
+      </div>
+    </article>
+    <article class="room-card " id="room-FHC"
+      data-group="living"
+      data-wknd="0"
+      data-nextwknd="1"
+      data-holiday="1"
+      data-hottub="1"
+      data-adult3="0">
+      <div class="gal-col" data-gallery='[{&quot;src&quot;: &quot;assets/srl/FHC_0.jpg&quot;, &quot;cap&quot;: &quot;Foothill Close · 官方实拍图 1 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/FHC_1.jpg&quot;, &quot;cap&quot;: &quot;Foothill Close · 官方实拍图 2 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/FHC_2.jpg&quot;, &quot;cap&quot;: &quot;Foothill Close · 官方实拍图 3 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/FHC_3.jpg&quot;, &quot;cap&quot;: &quot;Foothill Close · 官方实拍图 4 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/FHC_4.jpg&quot;, &quot;cap&quot;: &quot;Foothill Close · 官方实拍图 5 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/FHC_5.jpg&quot;, &quot;cap&quot;: &quot;Foothill Close · 官方实拍图 6 / 6&quot;}]'>
+        <div class="hero-stage" onclick="openLightbox(this.parentElement, Number(this.dataset.idx||0))" data-idx="0" title="点击查看大图">
+          <img class="hero-img" src="assets/srl/FHC_0.jpg" alt="Foothill Close">
+          <span class="zoom-hint">点击看 2048px 大图 ⤢</span>
+          <span class="hero-cap">Foothill Close · 共 6 张高清实拍</span>
+        </div>
+        <div class="th-strip"><button type="button" class="th-btn active" data-src="assets/srl/FHC_0.jpg" data-cap="Foothill Close 实拍图 1" data-idx="0"><img src="assets/srl/FHC_0.jpg" alt="Foothill Close" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/FHC_1.jpg" data-cap="Foothill Close 实拍图 2" data-idx="1"><img src="assets/srl/FHC_1.jpg" alt="Foothill Close" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/FHC_2.jpg" data-cap="Foothill Close 实拍图 3" data-idx="2"><img src="assets/srl/FHC_2.jpg" alt="Foothill Close" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/FHC_3.jpg" data-cap="Foothill Close 实拍图 4" data-idx="3"><img src="assets/srl/FHC_3.jpg" alt="Foothill Close" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/FHC_4.jpg" data-cap="Foothill Close 实拍图 5" data-idx="4"><img src="assets/srl/FHC_4.jpg" alt="Foothill Close" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/FHC_5.jpg" data-cap="Foothill Close 实拍图 6" data-idx="5"><img src="assets/srl/FHC_5.jpg" alt="Foothill Close" loading="lazy"></button></div>
+      </div>
+      <div class="info-col">
+        <div class="card-top">
+          <span class="tier-pill home">单层无台阶 · Don Jacobs 经典小宅</span>
+          <span class="code-tag">Sea Ranch Living 独栋 · FHC</span>
+        </div>
+        <h3>Foothill Close</h3>
+        <div class="arch-line">建筑背景：Don Jacobs 设计单层 Sea Ranch 宅</div>
+        <div class="rate-row"><span class="rp sold">本周末 12/12 到 14 已满</span><span class="rp ok">下周末 12/19 到 21：$1,808 / 2晚</span><span class="rp ref">平日参考：$1,467 / 2晚</span></div>
+        <div class="view-box">
+          <div class="vb-head">窗外真实 View · B+ 级 · 林间远眺一抹蓝海</div>
+          <p>阳光大木露台 + 局部蓝海远景，带室外热浴缸与 EV 充电，单层无楼梯非常轻松。</p>
+        </div>
+        <div class="spec-grid">
+          <div class="wide"><span>床位与卫浴</span><b>2 卧 2 卫 · 1 King + 1 Queen（最多 4 人）</b></div>
+          <div class="wide"><span>面积与位置</span><b>1,277 sq. ft. · 距主楼 4.7 英里</b></div>
+          <div><span>室外热浴缸</span><b>有 ✓</b></div>
+          <div><span>3+ 成人真床</span><b>不足 3 张成人真床</b></div>
+        </div>
+        <div class="caveat-box"><b>实话提醒：</b>仅 2 张床且为远距局部海景，2 月周末约 $1,702 / 2晚。</div>
+        <div class="card-cta">
+          <button type="button" class="btn-sec" onclick="openSrlImmerse('room-FHC')">沉浸模式看这套 ▸</button>
+          <a class="btn-pri" href="https://www.thesearanchlodge.com/lodging/foothill-close" target="_blank" rel="noopener">官网介绍与预订 ↗</a>
+          <button type="button" class="btn-elim" onclick="eliminateSrlRoom('FHC', this)">淘汰</button>
+        </div>
+      </div>
+    </article>
+    <article class="room-card " id="room-SH"
+      data-group="living"
+      data-wknd="0"
+      data-nextwknd="1"
+      data-holiday="1"
+      data-hottub="1"
+      data-adult3="0">
+      <div class="gal-col" data-gallery='[{&quot;src&quot;: &quot;assets/srl/SH_0.jpg&quot;, &quot;cap&quot;: &quot;Shanti House · 官方实拍图 1 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/SH_1.jpg&quot;, &quot;cap&quot;: &quot;Shanti House · 官方实拍图 2 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/SH_2.jpg&quot;, &quot;cap&quot;: &quot;Shanti House · 官方实拍图 3 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/SH_3.jpg&quot;, &quot;cap&quot;: &quot;Shanti House · 官方实拍图 4 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/SH_4.jpg&quot;, &quot;cap&quot;: &quot;Shanti House · 官方实拍图 5 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/SH_5.jpg&quot;, &quot;cap&quot;: &quot;Shanti House · 官方实拍图 6 / 6&quot;}]'>
+        <div class="hero-stage" onclick="openLightbox(this.parentElement, Number(this.dataset.idx||0))" data-idx="0" title="点击查看大图">
+          <img class="hero-img" src="assets/srl/SH_0.jpg" alt="Shanti House">
+          <span class="zoom-hint">点击看 2048px 大图 ⤢</span>
+          <span class="hero-cap">Shanti House · 共 6 张高清实拍</span>
+        </div>
+        <div class="th-strip"><button type="button" class="th-btn active" data-src="assets/srl/SH_0.jpg" data-cap="Shanti House 实拍图 1" data-idx="0"><img src="assets/srl/SH_0.jpg" alt="Shanti House" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/SH_1.jpg" data-cap="Shanti House 实拍图 2" data-idx="1"><img src="assets/srl/SH_1.jpg" alt="Shanti House" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/SH_2.jpg" data-cap="Shanti House 实拍图 3" data-idx="2"><img src="assets/srl/SH_2.jpg" alt="Shanti House" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/SH_3.jpg" data-cap="Shanti House 实拍图 4" data-idx="3"><img src="assets/srl/SH_3.jpg" alt="Shanti House" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/SH_4.jpg" data-cap="Shanti House 实拍图 5" data-idx="4"><img src="assets/srl/SH_4.jpg" alt="Shanti House" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/SH_5.jpg" data-cap="Shanti House 实拍图 6" data-idx="5"><img src="assets/srl/SH_5.jpg" alt="Shanti House" loading="lazy"></button></div>
+      </div>
+      <div class="info-col">
+        <div class="card-top">
+          <span class="tier-pill home">八角海崖草甸亭 · 海湾直视热浴缸</span>
+          <span class="code-tag">Sea Ranch Living 独栋 · SH</span>
+        </div>
+        <h3>Shanti House</h3>
+        <div class="arch-line">建筑背景：八角全景采光亭 + Bruce Johnson 雕塑入户</div>
+        <div class="rate-row"><span class="rp sold">本周末 12/12 到 14 已满</span><span class="rp ok">下周末 12/18 到 21：$4,651 / 3晚</span></div>
+        <div class="view-box">
+          <div class="vb-head">窗外真实 View · S 级 · 草甸无遮挡直视海湾</div>
+          <p>看实拍图 1 与图 2：独特八角原木穹顶配超大天窗，卧室落地木门外就是正对草甸与太平洋海湾的木桶热浴缸！</p>
+        </div>
+        <div class="spec-grid">
+          <div class="wide"><span>床位与卫浴</span><b>2 卧 2 卫 · 1 King + 1 Queen（最多 4 人）</b></div>
+          <div class="wide"><span>面积与位置</span><b>1,277 sq. ft. · 距主楼 5.0 英里 · EV 充电</b></div>
+          <div><span>室外热浴缸</span><b>有 ✓</b></div>
+          <div><span>3+ 成人真床</span><b>不足 3 张成人真床</b></div>
+        </div>
+        <div class="caveat-box"><b>实话提醒：</b>仅 2 张床，适合 2 到 4 人追求独特几何建筑与海湾视野。</div>
+        <div class="card-cta">
+          <button type="button" class="btn-sec" onclick="openSrlImmerse('room-SH')">沉浸模式看这套 ▸</button>
+          <a class="btn-pri" href="https://www.thesearanchlodge.com/lodging/shanti-house" target="_blank" rel="noopener">官网介绍与预订 ↗</a>
+          <button type="button" class="btn-elim" onclick="eliminateSrlRoom('SH', this)">淘汰</button>
+        </div>
+      </div>
+    </article>
+    <article class="room-card " id="room-CDL"
+      data-group="living"
+      data-wknd="0"
+      data-nextwknd="0"
+      data-holiday="0"
+      data-hottub="1"
+      data-adult3="1">
+      <div class="gal-col" data-gallery='[{&quot;src&quot;: &quot;assets/srl/CDL_0.jpg&quot;, &quot;cap&quot;: &quot;Casa de Luz House · 官方实拍图 1 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/CDL_1.jpg&quot;, &quot;cap&quot;: &quot;Casa de Luz House · 官方实拍图 2 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/CDL_2.jpg&quot;, &quot;cap&quot;: &quot;Casa de Luz House · 官方实拍图 3 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/CDL_3.jpg&quot;, &quot;cap&quot;: &quot;Casa de Luz House · 官方实拍图 4 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/CDL_4.jpg&quot;, &quot;cap&quot;: &quot;Casa de Luz House · 官方实拍图 5 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/CDL_5.jpg&quot;, &quot;cap&quot;: &quot;Casa de Luz House · 官方实拍图 6 / 6&quot;}]'>
+        <div class="hero-stage" onclick="openLightbox(this.parentElement, Number(this.dataset.idx||0))" data-idx="0" title="点击查看大图">
+          <img class="hero-img" src="assets/srl/CDL_0.jpg" alt="Casa de Luz House">
+          <span class="zoom-hint">点击看 2048px 大图 ⤢</span>
+          <span class="hero-cap">Casa de Luz House · 共 6 张高清实拍</span>
+        </div>
+        <div class="th-strip"><button type="button" class="th-btn active" data-src="assets/srl/CDL_0.jpg" data-cap="Casa de Luz House 实拍图 1" data-idx="0"><img src="assets/srl/CDL_0.jpg" alt="Casa de Luz House" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/CDL_1.jpg" data-cap="Casa de Luz House 实拍图 2" data-idx="1"><img src="assets/srl/CDL_1.jpg" alt="Casa de Luz House" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/CDL_2.jpg" data-cap="Casa de Luz House 实拍图 3" data-idx="2"><img src="assets/srl/CDL_2.jpg" alt="Casa de Luz House" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/CDL_3.jpg" data-cap="Casa de Luz House 实拍图 4" data-idx="3"><img src="assets/srl/CDL_3.jpg" alt="Casa de Luz House" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/CDL_4.jpg" data-cap="Casa de Luz House 实拍图 5" data-idx="4"><img src="assets/srl/CDL_4.jpg" alt="Casa de Luz House" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/CDL_5.jpg" data-cap="Casa de Luz House 实拍图 6" data-idx="5"><img src="assets/srl/CDL_5.jpg" alt="Casa de Luz House" loading="lazy"></button></div>
+      </div>
+      <div class="info-col">
+        <div class="card-top">
+          <span class="tier-pill home">双主卧套房 + 二楼海景露台</span>
+          <span class="code-tag">Sea Ranch Living 独栋 · CDL</span>
+        </div>
+        <h3>Casa de Luz House</h3>
+        <div class="arch-line">建筑背景：挑高斜窗光影现代宅</div>
+        <div class="rate-row"><span class="rp sold">本周末 12/12 到 14 已满</span><span class="rp ref">平日参考：$2,219 / 2晚</span></div>
+        <div class="view-box">
+          <div class="vb-head">窗外真实 View · B+ 级 · 林海局部海景 + 极佳采光</div>
+          <p>名如其屋（光之屋），二楼独立 King 主卧配观海露台与阁楼办公区，配热浴缸、壁炉与 EV 充电。</p>
+        </div>
+        <div class="spec-grid">
+          <div class="wide"><span>床位与卫浴</span><b>3 卧 3 卫 · 2 King + 1 Queen（最多 8 人）</b></div>
+          <div class="wide"><span>面积与位置</span><b>2,339 sq. ft. · 距主楼 5.3 英里</b></div>
+          <div><span>室外热浴缸</span><b>有 ✓</b></div>
+          <div><span>3+ 成人真床</span><b>满足 ✓</b></div>
+        </div>
+        <div class="caveat-box"><b>实话提醒：</b>属于局部海景（Partial Ocean View），12/15 到 17 工作日约 $2,219 / 2晚。</div>
+        <div class="card-cta">
+          <button type="button" class="btn-sec" onclick="openSrlImmerse('room-CDL')">沉浸模式看这套 ▸</button>
+          <a class="btn-pri" href="https://www.thesearanchlodge.com/lodging/casa-de-luz" target="_blank" rel="noopener">官网介绍与预订 ↗</a>
+          <button type="button" class="btn-elim" onclick="eliminateSrlRoom('CDL', this)">淘汰</button>
+        </div>
+      </div>
+    </article>
+    <article class="room-card is-highlight" id="room-TAG"
+      data-group="living"
+      data-wknd="1"
+      data-nextwknd="1"
+      data-holiday="1"
+      data-hottub="0"
+      data-adult3="0">
+      <div class="gal-col" data-gallery='[{&quot;src&quot;: &quot;assets/srl/TAG_3.jpg&quot;, &quot;cap&quot;: &quot;Tallgrass · 官方实拍图 1 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/TAG_0.jpg&quot;, &quot;cap&quot;: &quot;Tallgrass · 官方实拍图 2 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/TAG_1.jpg&quot;, &quot;cap&quot;: &quot;Tallgrass · 官方实拍图 3 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/TAG_2.jpg&quot;, &quot;cap&quot;: &quot;Tallgrass · 官方实拍图 4 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/TAG_5.jpg&quot;, &quot;cap&quot;: &quot;Tallgrass · 官方实拍图 5 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/TAG_4.jpg&quot;, &quot;cap&quot;: &quot;Tallgrass · 官方实拍图 6 / 6&quot;}]'>
+        <div class="hero-stage" onclick="openLightbox(this.parentElement, Number(this.dataset.idx||0))" data-idx="0" title="点击查看大图">
+          <img class="hero-img" src="assets/srl/TAG_3.jpg" alt="Tallgrass">
+          <span class="zoom-hint">点击看 2048px 大图 ⤢</span>
+          <span class="hero-cap">Tallgrass · 共 6 张高清实拍</span>
+        </div>
+        <div class="th-strip"><button type="button" class="th-btn active" data-src="assets/srl/TAG_3.jpg" data-cap="Tallgrass 实拍图 1" data-idx="0"><img src="assets/srl/TAG_3.jpg" alt="Tallgrass" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/TAG_0.jpg" data-cap="Tallgrass 实拍图 2" data-idx="1"><img src="assets/srl/TAG_0.jpg" alt="Tallgrass" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/TAG_1.jpg" data-cap="Tallgrass 实拍图 3" data-idx="2"><img src="assets/srl/TAG_1.jpg" alt="Tallgrass" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/TAG_2.jpg" data-cap="Tallgrass 实拍图 4" data-idx="3"><img src="assets/srl/TAG_2.jpg" alt="Tallgrass" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/TAG_5.jpg" data-cap="Tallgrass 实拍图 5" data-idx="4"><img src="assets/srl/TAG_5.jpg" alt="Tallgrass" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/TAG_4.jpg" data-cap="Tallgrass 实拍图 6" data-idx="5"><img src="assets/srl/TAG_4.jpg" alt="Tallgrass" loading="lazy"></button></div>
+      </div>
+      <div class="info-col">
+        <div class="card-top">
+          <span class="tier-pill open-now">本周末 12/12 到 14 可订 · 全景海景</span>
+          <span class="code-tag">Sea Ranch Living 独栋 · TAG</span>
+        </div>
+        <h3>Tallgrass</h3>
+        <div class="arch-line">建筑背景：经典 Sea Ranch 海景现代宅</div>
+        <div class="rate-row"><span class="rp open">本周末 12/12 到 14：$1,632 / 2晚</span><span class="rp ok">下周末 12/19 到 21：$1,808 / 2晚</span><span class="rp ref">平日参考：$1,397 / 2晚</span></div>
+        <div class="view-box">
+          <div class="vb-head">窗外真实 View · S 级 · 每间房无遮挡太平洋海景</div>
+          <p>看实拍图 1 到 4：客厅三面巨幅落地窗、主卧转角玻璃窗与二楼阁楼整排大窗全部正对太平洋与海滨柏树林，采光与海景极震撼。</p>
+        </div>
+        <div class="spec-grid">
+          <div class="wide"><span>床位与卫浴</span><b>2 卧 + 阁楼 · 1 King + 1 Queen + 阁楼 2 张单人床 · 2 卫</b></div>
+          <div class="wide"><span>面积与位置</span><b>2,113 到 2,200+ sq. ft. · 距主楼 7.2 英里</b></div>
+          <div><span>室外热浴缸</span><b>无</b></div>
+          <div><span>3+ 成人真床</span><b>不足 3 张成人真床</b></div>
+        </div>
+        <div class="caveat-box"><b>实话提醒：</b>官网细则明确写着「阁楼 2 张 Twin 单人床不适合成人睡 (not suitable for adults)」，且无热浴缸、无浴缸。如果 2 到 4 位成人睡 2 张大床，两晚全含税 $1,632 性价比极高！</div>
+        <div class="card-cta">
+          <button type="button" class="btn-sec" onclick="openSrlImmerse('room-TAG')">沉浸模式看这套 ▸</button>
+          <a class="btn-pri" href="https://www.thesearanchlodge.com/lodging/tallgrass" target="_blank" rel="noopener">官网介绍与预订 ↗</a>
+          <button type="button" class="btn-elim" onclick="eliminateSrlRoom('TAG', this)">淘汰</button>
+        </div>
+      </div>
+    </article>
+    <article class="room-card " id="room-DEL"
+      data-group="living"
+      data-wknd="0"
+      data-nextwknd="0"
+      data-holiday="0"
+      data-hottub="0"
+      data-adult3="1">
+      <div class="gal-col" data-gallery='[{&quot;src&quot;: &quot;assets/srl/DEL_0.jpg&quot;, &quot;cap&quot;: &quot;Del Mar · 官方实拍图 1 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/DEL_3.jpg&quot;, &quot;cap&quot;: &quot;Del Mar · 官方实拍图 2 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/DEL_1.jpg&quot;, &quot;cap&quot;: &quot;Del Mar · 官方实拍图 3 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/DEL_2.jpg&quot;, &quot;cap&quot;: &quot;Del Mar · 官方实拍图 4 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/DEL_4.jpg&quot;, &quot;cap&quot;: &quot;Del Mar · 官方实拍图 5 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/DEL_5.jpg&quot;, &quot;cap&quot;: &quot;Del Mar · 官方实拍图 6 / 6&quot;}]'>
+        <div class="hero-stage" onclick="openLightbox(this.parentElement, Number(this.dataset.idx||0))" data-idx="0" title="点击查看大图">
+          <img class="hero-img" src="assets/srl/DEL_0.jpg" alt="Del Mar">
+          <span class="zoom-hint">点击看 2048px 大图 ⤢</span>
+          <span class="hero-cap">Del Mar · 共 6 张高清实拍</span>
+        </div>
+        <div class="th-strip"><button type="button" class="th-btn active" data-src="assets/srl/DEL_0.jpg" data-cap="Del Mar 实拍图 1" data-idx="0"><img src="assets/srl/DEL_0.jpg" alt="Del Mar" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/DEL_3.jpg" data-cap="Del Mar 实拍图 2" data-idx="1"><img src="assets/srl/DEL_3.jpg" alt="Del Mar" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/DEL_1.jpg" data-cap="Del Mar 实拍图 3" data-idx="2"><img src="assets/srl/DEL_1.jpg" alt="Del Mar" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/DEL_2.jpg" data-cap="Del Mar 实拍图 4" data-idx="3"><img src="assets/srl/DEL_2.jpg" alt="Del Mar" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/DEL_4.jpg" data-cap="Del Mar 实拍图 5" data-idx="4"><img src="assets/srl/DEL_4.jpg" alt="Del Mar" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/DEL_5.jpg" data-cap="Del Mar 实拍图 6" data-idx="5"><img src="assets/srl/DEL_5.jpg" alt="Del Mar" loading="lazy"></button></div>
+      </div>
+      <div class="info-col">
+        <div class="card-top">
+          <span class="tier-pill home">暗黑谷仓建筑美学 · Malcolm Davis AIA</span>
+          <span class="code-tag">Sea Ranch Living 独栋 · DEL</span>
+        </div>
+        <h3>Del Mar</h3>
+        <div class="arch-line">建筑背景：Malcolm Davis AIA 设计（2007）</div>
+        <div class="rate-row"><span class="rp sold">本周末 12/12 到 14 已满</span><span class="rp ref">平日参考：$2,102 / 2晚</span></div>
+        <div class="view-box">
+          <div class="vb-head">窗外真实 View · S 级 · 开阔草甸 + 太平洋全景（紧邻 Bluff Trail）</div>
+          <p>炭黑极简现代谷仓外观，室内匹配原生冷杉木与地暖水泥地，整排落地窗直望大海与草甸，几步即上海岸悬崖步道。</p>
+        </div>
+        <div class="spec-grid">
+          <div class="wide"><span>床位与卫浴</span><b>3 卧 2 卫 · 1 King + 2 Queen + 2 Twin（最多 6 人）</b></div>
+          <div class="wide"><span>面积与位置</span><b>2,460 sq. ft. · 距主楼 7.3 英里</b></div>
+          <div><span>室外热浴缸</span><b>无</b></div>
+          <div><span>3+ 成人真床</span><b>满足 ✓</b></div>
+        </div>
+        <div class="caveat-box"><b>实话提醒：</b>12/15 到 17 工作日有空（$2,102 / 2晚），周末多已订满，无室外热浴缸（室内有浴缸）。</div>
+        <div class="card-cta">
+          <button type="button" class="btn-sec" onclick="openSrlImmerse('room-DEL')">沉浸模式看这套 ▸</button>
+          <a class="btn-pri" href="https://www.thesearanchlodge.com/lodging/del-mar-meadow" target="_blank" rel="noopener">官网介绍与预订 ↗</a>
+          <button type="button" class="btn-elim" onclick="eliminateSrlRoom('DEL', this)">淘汰</button>
+        </div>
+      </div>
+    </article>
+    <article class="room-card " id="room-WTH"
+      data-group="living"
+      data-wknd="0"
+      data-nextwknd="0"
+      data-holiday="0"
+      data-hottub="1"
+      data-adult3="1">
+      <div class="gal-col" data-gallery='[{&quot;src&quot;: &quot;assets/srl/WTH_0.jpg&quot;, &quot;cap&quot;: &quot;White Tail · 官方实拍图 1 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/WTH_1.jpg&quot;, &quot;cap&quot;: &quot;White Tail · 官方实拍图 2 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/WTH_2.jpg&quot;, &quot;cap&quot;: &quot;White Tail · 官方实拍图 3 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/WTH_3.jpg&quot;, &quot;cap&quot;: &quot;White Tail · 官方实拍图 4 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/WTH_4.jpg&quot;, &quot;cap&quot;: &quot;White Tail · 官方实拍图 5 / 6&quot;}, {&quot;src&quot;: &quot;assets/srl/WTH_5.jpg&quot;, &quot;cap&quot;: &quot;White Tail · 官方实拍图 6 / 6&quot;}]'>
+        <div class="hero-stage" onclick="openLightbox(this.parentElement, Number(this.dataset.idx||0))" data-idx="0" title="点击查看大图">
+          <img class="hero-img" src="assets/srl/WTH_0.jpg" alt="White Tail">
+          <span class="zoom-hint">点击看 2048px 大图 ⤢</span>
+          <span class="hero-cap">White Tail · 共 6 张高清实拍</span>
+        </div>
+        <div class="th-strip"><button type="button" class="th-btn active" data-src="assets/srl/WTH_0.jpg" data-cap="White Tail 实拍图 1" data-idx="0"><img src="assets/srl/WTH_0.jpg" alt="White Tail" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/WTH_1.jpg" data-cap="White Tail 实拍图 2" data-idx="1"><img src="assets/srl/WTH_1.jpg" alt="White Tail" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/WTH_2.jpg" data-cap="White Tail 实拍图 3" data-idx="2"><img src="assets/srl/WTH_2.jpg" alt="White Tail" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/WTH_3.jpg" data-cap="White Tail 实拍图 4" data-idx="3"><img src="assets/srl/WTH_3.jpg" alt="White Tail" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/WTH_4.jpg" data-cap="White Tail 实拍图 5" data-idx="4"><img src="assets/srl/WTH_4.jpg" alt="White Tail" loading="lazy"></button><button type="button" class="th-btn " data-src="assets/srl/WTH_5.jpg" data-cap="White Tail 实拍图 6" data-idx="5"><img src="assets/srl/WTH_5.jpg" alt="White Tail" loading="lazy"></button></div>
+      </div>
+      <div class="info-col">
+        <div class="card-top">
+          <span class="tier-pill home">树林私密高尔夫 + 局部海景 · 4 床</span>
+          <span class="code-tag">Sea Ranch Living 独栋 · WTH</span>
+        </div>
+        <h3>White Tail</h3>
+        <div class="arch-line">建筑背景：Charles Moore 风格林间隐居宅</div>
+        <div class="rate-row"><span class="rp sold">本周末 12/12 到 14 已满</span></div>
+        <div class="view-box">
+          <div class="vb-head">窗外真实 View · B 级 · 树林与高尔夫球道 + 远海一瞥</div>
+          <p>藏在林间极安静，楼上观景客厅配望远镜，楼下热浴缸与私人草坪庭院。</p>
+        </div>
+        <div class="spec-grid">
+          <div class="wide"><span>床位与卫浴</span><b>3 卧 2 卫 · 1 King + 1 Queen + 1 Full + 1 Twin（最多 6 人）</b></div>
+          <div class="wide"><span>面积与位置</span><b>1,241 sq. ft. · 距主楼 8.0 英里 · 可带狗</b></div>
+          <div><span>室外热浴缸</span><b>有 ✓</b></div>
+          <div><span>3+ 成人真床</span><b>满足 ✓</b></div>
+        </div>
+        <div class="caveat-box"><b>实话提醒：</b>离主楼最远（8 英里），以林景为主而非大片海景。</div>
+        <div class="card-cta">
+          <button type="button" class="btn-sec" onclick="openSrlImmerse('room-WTH')">沉浸模式看这套 ▸</button>
+          <a class="btn-pri" href="https://www.thesearanchlodge.com/lodging/white-tail" target="_blank" rel="noopener">官网介绍与预订 ↗</a>
+          <button type="button" class="btn-elim" onclick="eliminateSrlRoom('WTH', this)">淘汰</button>
+        </div>
+      </div>
+    </article></div>
+  </div>
+
+  <div class="bonus-strip">
+    <div>
+      <strong style="font-size:15px">本周末主楼独家彩蛋活动：12/13 (周日) 9:00am 到 12:00pm 海岸野生蘑菇采摘 (Mushroom Foraging)</strong>
+      <div style="font-size:13px;color:var(--ink-2);margin-top:3px">由本地 15 年经验向导 Ty the Fungi 带队，从主楼 Fireside Lounge 集合出发进红木林认野生菌（$160/人，需预约，即使住附近 Airbnb 或独栋也可报）。</div>
+    </div>
+    <a class="btn-pri" href="https://www.thesearanchlodge.com/programming/mushroom-foraging-1213" target="_blank" rel="noopener">查看 12/13 采蘑菇详情 ↗</a>
+  </div>
+</div>
+
+<!-- Pure-White Editorial Immersive Showcase Overlay -->
+<div class="imm-ov" id="srlImm" hidden></div>
+
+<!-- Fullscreen 2048px Lightbox -->
+<div class="lb-bg" id="lightbox" hidden>
+  <button type="button" class="lb-btn lb-close" id="lbClose" aria-label="关闭">✕</button>
+  <button type="button" class="lb-btn lb-prev" id="lbPrev" aria-label="上一张">‹</button>
+  <button type="button" class="lb-btn lb-next" id="lbNext" aria-label="下一张">›</button>
+  <div class="lb-stage"><img id="lbImg" src="" alt=""></div>
+  <div class="lb-cap" id="lbCap"></div>
+</div>
+
+<script>
+// Thumbnail switcher inside each card
+document.querySelectorAll('.gal-col').forEach(col => {
+  const heroImg = col.querySelector('.hero-img');
+  const heroCap = col.querySelector('.hero-cap');
+  const stage = col.querySelector('.hero-stage');
+  const btns = col.querySelectorAll('.th-btn');
+  btns.forEach(btn => {
+    btn.onclick = (e) => {
+      e.stopPropagation();
+      heroImg.src = btn.dataset.src;
+      heroCap.textContent = btn.dataset.cap;
+      stage.dataset.idx = btn.dataset.idx;
+      btns.forEach(b => b.classList.toggle('active', b === btn));
+    };
+  });
+});
+
+// Lightbox
+let lbItems = [];
+let lbIdx = 0;
+const lb = document.getElementById('lightbox');
+const lbImg = document.getElementById('lbImg');
+const lbCap = document.getElementById('lbCap');
+
+function renderLb(){
+  const it = lbItems[lbIdx];
+  if(!it) return;
+  lbImg.src = it.src;
+  lbCap.textContent = `${it.cap}  (${lbIdx+1} / ${lbItems.length})`;
+  document.getElementById('lbPrev').style.display = lbItems.length > 1 ? 'grid' : 'none';
+  document.getElementById('lbNext').style.display = lbItems.length > 1 ? 'grid' : 'none';
+}
+function openLightbox(galCol, idx){
+  try{ lbItems = JSON.parse(galCol.dataset.gallery || '[]'); }catch(e){ lbItems = []; }
+  if(!lbItems.length) return;
+  lbIdx = Math.max(0, Math.min(idx || 0, lbItems.length - 1));
+  renderLb();
+  lb.hidden = false;
+}
+function openSingleLightbox(src, cap){
+  lbItems = [{src, cap}];
+  lbIdx = 0;
+  renderLb();
+  lb.hidden = false;
+}
+function closeLb(){ lb.hidden = true; }
+document.getElementById('lbClose').onclick = closeLb;
+document.getElementById('lbPrev').onclick = (e) => { e.stopPropagation(); lbIdx = (lbIdx - 1 + lbItems.length) % lbItems.length; renderLb(); };
+document.getElementById('lbNext').onclick = (e) => { e.stopPropagation(); lbIdx = (lbIdx + 1) % lbItems.length; renderLb(); };
+lb.onclick = (e) => { if(e.target === lb) closeLb(); };
+document.addEventListener('keydown', e => {
+  if(lb.hidden) return;
+  if(e.key === 'Escape') closeLb();
+  if(e.key === 'ArrowLeft'){ lbIdx = (lbIdx - 1 + lbItems.length) % lbItems.length; renderLb(); }
+  if(e.key === 'ArrowRight'){ lbIdx = (lbIdx + 1) % lbItems.length; renderLb(); }
+});
+
+// Filter tabs
+document.querySelectorAll('#filterTabs .f-btn').forEach(btn => {
+  btn.onclick = () => {
+    document.querySelectorAll('#filterTabs .f-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const f = btn.dataset.f;
+    let visLodge = 0, visLiving = 0;
+    document.querySelectorAll('.room-card').forEach(card => {
+      let ok = true;
+      if(f === 'wknd') ok = card.dataset.wknd === '1';
+      else if(f === 'nextwknd') ok = card.dataset.nextwknd === '1';
+      else if(f === 'lodge') ok = card.dataset.group === 'lodge';
+      else if(f === 'living') ok = card.dataset.group === 'living';
+      else if(f === 'holiday') ok = card.dataset.holiday === '1';
+      else if(f === 'hottub') ok = card.dataset.hottub === '1';
+      else if(f === 'adult3') ok = card.dataset.adult3 === '1';
+      card.hidden = !ok;
+      if(ok){
+        if(card.dataset.group === 'lodge') visLodge++;
+        else visLiving++;
+      }
+    });
+    document.getElementById('secLodge').style.display = visLodge ? '' : 'none';
+    document.getElementById('secLiving').style.display = visLiving ? '' : 'none';
+    document.getElementById('countLbl').innerHTML = `当前显示 <b>${visLodge + visLiving}</b> 种房型 / 独栋`;
+  };
+});
+
+function jumpTo(id){
+  document.querySelector('#filterTabs .f-btn[data-f="all"]').click();
+  const el = document.getElementById(id);
+  if(el) el.scrollIntoView({behavior:'smooth', block:'start'});
+}
+// Permanent Eliminate + Server Archive Sync
+const ELIM_KEY = 'norcal_cabins_elim_v1';
+const ARCHIVE_API = '';
+let elimStore = { cabins: [], pois: [], cabin_ids: [], poi_ids: [] };
+try {
+  const raw = localStorage.getItem(ELIM_KEY);
+  if(raw) elimStore = Object.assign(elimStore, JSON.parse(raw));
+} catch(e) {}
+const elimSet = new Set(elimStore.cabin_ids || []);
+function srlKey(code){ return 'SRL_' + code; }
+
+function saveElimLocal(){
+  elimStore.cabin_ids = [...elimSet];
+  try { localStorage.setItem(ELIM_KEY, JSON.stringify(elimStore)); } catch(e) {}
+}
+function applyElimSrl(){
+  document.querySelectorAll('.room-card').forEach(card => {
+    const code = card.id.replace(/^room-/, '');
+    if(elimSet.has(srlKey(code)) || elimSet.has(code)) card.remove();
+  });
+  const activeBtn = document.querySelector('#filterTabs .f-btn.active');
+  if(activeBtn) activeBtn.click();
+}
+function eliminateSrlRoom(code, btn){
+  const key = srlKey(code);
+  const card = document.getElementById('room-' + code);
+  const title = card ? (card.querySelector('h3')?.textContent || code) : code;
+  elimSet.add(key);
+  elimStore.cabins = elimStore.cabins || [];
+  elimStore.cabins.push({ id: key, title: 'Sea Ranch Lodge · ' + title, town: 'The Sea Ranch', mode: 'srl', eliminated_at: new Date().toISOString() });
+  saveElimLocal();
+  
+  applyElimSrl();
+}
+
+
+// Pure-White Editorial Immersive Showcase (One-by-One)
+const srlImm = { open: false, cardId: null, photoIdx: 0, contain: false };
+function visibleCards(){ return [...document.querySelectorAll('.room-card')].filter(c => !c.hidden); }
+
+function openSrlImmerse(startId){
+  const cards = visibleCards();
+  if(!cards.length) return;
+  srlImm.open = true;
+  srlImm.cardId = (startId && cards.some(c => c.id === startId)) ? startId : cards[0].id;
+  srlImm.photoIdx = 0;
+  srlImm.contain = false;
+  document.getElementById('srlImm').hidden = false;
+  renderSrlImmerse();
+}
+function closeSrlImmerse(){
+  srlImm.open = false;
+  document.getElementById('srlImm').hidden = true;
+}
+function renderSrlImmerse(){
+  if(!srlImm.open) return;
+  const ov = document.getElementById('srlImm');
+  const cards = visibleCards();
+  if(!cards.length){ closeSrlImmerse(); return; }
+  let idx = cards.findIndex(c => c.id === srlImm.cardId);
+  if(idx < 0){ idx = 0; srlImm.cardId = cards[0].id; srlImm.photoIdx = 0; }
+  const card = cards[idx];
+  const code = card.id.replace(/^room-/, '');
+  let gallery = [];
+  try{ gallery = JSON.parse(card.querySelector('.gal-col').dataset.gallery || '[]'); }catch(e){}
+  if(srlImm.photoIdx >= gallery.length) srlImm.photoIdx = 0;
+  const curImg = gallery[srlImm.photoIdx] || {src:'', cap:''};
+  const pct = ((idx + 1) / cards.length) * 100;
+
+  const badgeHtml = card.querySelector('.card-top')?.innerHTML || '';
+  const titleTxt = card.querySelector('h3')?.textContent || '';
+  const archHtml = card.querySelector('.arch-line')?.outerHTML || '';
+  const ratesHtml = card.querySelector('.rate-row')?.outerHTML || '';
+  const viewHtml = card.querySelector('.view-box')?.outerHTML || '';
+  const specHtml = card.querySelector('.spec-grid')?.outerHTML || '';
+  const descHtml = card.querySelector('.desc-p')?.outerHTML || '';
+  const cavHtml = card.querySelector('.caveat-box')?.outerHTML || '';
+  const bookHref = card.querySelector('.btn-pri')?.href || '#';
+  const scopeTxt = document.querySelector('#filterTabs .f-btn.active')?.textContent || '全部';
+
+  ov.innerHTML = `
+    <div class="imm-top">
+      <div class="imm-prog" style="width:${pct.toFixed(1)}%"></div>
+      <div style="display:flex;align-items:center;gap:12px">
+        <button type="button" class="nav-pill" id="srlImmClose">← 返回列表</button>
+        <span style="font-size:13px;font-weight:750">The Sea Ranch Lodge · ${scopeTxt} · 由近到远 <span style="color:var(--ink-3);font-weight:600">· 第 ${idx+1} / ${cards.length} 套</span></span>
+      </div>
+      <span style="font-size:12px;color:var(--ink-3)">键盘 ← → 切下一套 · ↑ ↓ 切照片 · Esc 退出</span>
+    </div>
+    <div class="imm-body">
+      <div class="imm-left">
+        <div class="imm-stage ${srlImm.contain?"contain":""}">
+          <img src="${curImg.src}" alt="${curImg.cap}" id="srlImmHero">
+          <button type="button" class="imm-zbtn" id="srlImmZoom">${srlImm.contain ? "铺满画面" : "看完整原图 ⤢"}</button>
+          ${gallery.length > 1 ? `<button type="button" class="imm-arr prev" id="srlPhPrev">‹</button><button type="button" class="imm-arr next" id="srlPhNext">›</button>` : ""}
+          <div class="imm-cap"><span>${curImg.cap}</span><span>${srlImm.photoIdx+1} / ${gallery.length}</span></div>
+        </div>
+        ${gallery.length > 1 ? `<div class="imm-thumbs">${gallery.map((g, pi) => `<button type="button" class="imm-th ${pi===srlImm.photoIdx?"active":""}" data-spi="${pi}"><img src="${g.src}" alt=""></button>`).join("")}</div>` : ""}
+      </div>
+      <div class="imm-right">
+        <div class="imm-scroll">
+          <div class="card-top">${badgeHtml}</div>
+          <h2 style="margin:0;font-size:24px;font-weight:850;letter-spacing:-.025em;line-height:1.22">${titleTxt}</h2>
+          ${archHtml}
+          ${ratesHtml}
+          ${viewHtml}
+          ${specHtml}
+          ${descHtml}
+          ${cavHtml}
+        </div>
+        <div class="imm-dock">
+          <div style="display:inline-flex;gap:7px">
+            <button type="button" class="imm-nav-btn" id="srlPrevCard" ${idx===0?"disabled":""}>← 上一套</button>
+            <button type="button" class="imm-nav-btn" id="srlNextCard" ${idx===cards.length-1?"disabled":""}>下一套 →</button>
+          </div>
+          <div style="display:inline-flex;gap:7px;align-items:center">
+            <button type="button" class="btn-elim" style="margin-left:0" id="srlImmElim">淘汰</button>
+            <a class="btn-pri" href="${bookHref}" target="_blank" rel="noopener">去官网查看 / 预订 ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  `;
+
+  document.getElementById('srlImmClose').onclick = closeSrlImmerse;
+  document.getElementById('srlImmZoom').onclick = () => { srlImm.contain = !srlImm.contain; renderSrlImmerse(); };
+  document.getElementById('srlImmHero').onclick = () => { srlImm.contain = !srlImm.contain; renderSrlImmerse(); };
+  const pp = document.getElementById('srlPhPrev'), pn = document.getElementById('srlPhNext');
+  if(pp) pp.onclick = () => { srlImm.photoIdx = (srlImm.photoIdx - 1 + gallery.length) % gallery.length; renderSrlImmerse(); };
+  if(pn) pn.onclick = () => { srlImm.photoIdx = (srlImm.photoIdx + 1) % gallery.length; renderSrlImmerse(); };
+  ov.querySelectorAll('[data-spi]').forEach(b => { b.onclick = () => { srlImm.photoIdx = Number(b.dataset.spi); renderSrlImmerse(); }; });
+  document.getElementById('srlPrevCard').onclick = () => { if(idx>0){ srlImm.cardId = cards[idx-1].id; srlImm.photoIdx = 0; srlImm.contain = false; renderSrlImmerse(); } };
+  document.getElementById('srlNextCard').onclick = () => { if(idx<cards.length-1){ srlImm.cardId = cards[idx+1].id; srlImm.photoIdx = 0; srlImm.contain = false; renderSrlImmerse(); } };
+  document.getElementById('srlImmElim').onclick = () => {
+    const nextCard = cards[idx + 1] || cards[idx - 1];
+    eliminateSrlRoom(code, null);
+    if(nextCard){ srlImm.cardId = nextCard.id; srlImm.photoIdx = 0; srlImm.contain = false; renderSrlImmerse(); }
+    else closeSrlImmerse();
+  };
+}
+
+document.addEventListener('keydown', e => {
+  if(!srlImm.open || !lb.hidden) return;
+  const cards = visibleCards();
+  const idx = cards.findIndex(c => c.id === srlImm.cardId);
+  const card = cards[idx];
+  let gallery = [];
+  try{ gallery = JSON.parse(card.querySelector('.gal-col').dataset.gallery || '[]'); }catch(ex){}
+  if(e.key === 'Escape') closeSrlImmerse();
+  else if(e.key === 'ArrowRight' && idx < cards.length - 1){ srlImm.cardId = cards[idx+1].id; srlImm.photoIdx = 0; srlImm.contain = false; renderSrlImmerse(); }
+  else if(e.key === 'ArrowLeft' && idx > 0){ srlImm.cardId = cards[idx-1].id; srlImm.photoIdx = 0; srlImm.contain = false; renderSrlImmerse(); }
+  else if(e.key === 'ArrowDown' && gallery.length > 1){ e.preventDefault(); srlImm.photoIdx = (srlImm.photoIdx + 1) % gallery.length; renderSrlImmerse(); }
+  else if(e.key === 'ArrowUp' && gallery.length > 1){ e.preventDefault(); srlImm.photoIdx = (srlImm.photoIdx - 1 + gallery.length) % gallery.length; renderSrlImmerse(); }
+});
+
+const initTab = new URLSearchParams(location.search).get('tab');
+if(initTab){
+  const b = document.querySelector(`#filterTabs .f-btn[data-f="${initTab}"]`);
+  if(b) b.click();
+}
+applyElimSrl();
+const initMode = new URLSearchParams(location.search).get('mode');
+if(initMode === 'immerse'){
+  openSrlImmerse(new URLSearchParams(location.search).get('room') || null);
+}
+</script>
+
+<script>
+window.VOTE_CFG = {"readUrl": "https://textdb.online/nc26_761ed8df244fc956107040v1", "writeUrl": "https://textdb.online/update", "key": "nc26_761ed8df244fc956107040v1"};
+window.NV_CATALOG = {};
+document.querySelectorAll('.room-card').forEach(card => {
+  const code = card.id.replace(/^room-/, '');
+  const cid = 'SRL_' + code;
+  const h3 = card.querySelector('h3')?.textContent || cid;
+  const img = card.querySelector('.hero-img')?.getAttribute('src') || '';
+  const nwRate = card.querySelector('.rp.ok')?.textContent || card.querySelector('.rp.open')?.textContent || '';
+  window.NV_CATALOG[cid] = {
+    id: cid,
+    title: 'Sea Ranch · ' + h3,
+    price: nwRate,
+    drive: '约 3.3 小时',
+    town: 'The Sea Ranch',
+    thumb: img,
+    mode: card.dataset.wknd === '1' ? 'both' : 'next_weekend',
+  };
+  const cta = card.querySelector('.card-cta');
+  if(cta){
+    const slot = document.createElement('div');
+    slot.className = 'srl-vote-slot';
+    slot.dataset.cid = cid;
+    cta.after(slot);
+  }
+});
+function renderSrlVotes(){
+  if(!window.NorcalVote) return;
+  document.querySelectorAll('.srl-vote-slot').forEach(slot => {
+    slot.innerHTML = window.NorcalVote.cardVoteRowHtml(slot.dataset.cid);
+    window.NorcalVote.bindVoteEvents(slot);
+  });
+  if(srlImm.open){
+    const code = (srlImm.cardId || '').replace(/^room-/, '');
+    const slot = document.getElementById('srlImmVoteSlot');
+    if(slot && code){
+      const act = document.activeElement;
+      if(!act || act.id !== 'nvSrlImmNote'){
+        slot.innerHTML = window.NorcalVote.detailVoteBoxHtml('SRL_' + code, 'nvSrlImmNote');
+        window.NorcalVote.bindVoteEvents(slot);
+      }
+    }
+  }
+}
+const _origRenderSrlImm = renderSrlImmerse;
+renderSrlImmerse = function(){
+  _origRenderSrlImm();
+  if(!srlImm.open) return;
+  const sc = document.querySelector('#srlImm .imm-scroll');
+  const code = (srlImm.cardId || '').replace(/^room-/, '');
+  if(sc && code && window.NorcalVote){
+    let slot = document.getElementById('srlImmVoteSlot');
+    if(!slot){
+      slot = document.createElement('div');
+      slot.id = 'srlImmVoteSlot';
+      const vb = sc.querySelector('.view-box');
+      if(vb) vb.before(slot);
+      else sc.appendChild(slot);
+    }
+    slot.innerHTML = window.NorcalVote.detailVoteBoxHtml('SRL_' + code, 'nvSrlImmNote');
+    window.NorcalVote.bindVoteEvents(slot);
+  }
+};
+window.onNorcalVotesChanged = renderSrlVotes;
+window.onNorcalJumpCabin = function(cid){
+  if(String(cid).startsWith('SRL_')){
+    const target = 'room-' + cid.slice(4);
+    if(document.getElementById(target)) openSrlImmerse(target);
+  } else {
+    window.location.href = './#immerse=' + encodeURIComponent(cid);
+  }
+};
+document.addEventListener('DOMContentLoaded', renderSrlVotes);
+</script>
+<script src="assets/vote.js"></script>
+
+</body>
+</html>
