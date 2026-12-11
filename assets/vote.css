@@ -140,6 +140,40 @@
 .nv-sync-pill{font-size:11px;font-weight:700;color:#0F766E;background:#ECFDF5;padding:3px 8px;border-radius:999px}
 .nv-sync-pill.off{color:#B45309;background:#FFF8EE}
 
+/* Expanded Detail Drawer & Immersive Photo Gallery (30-109 photos/house) */
+.c-thumb-cnt{
+  position:absolute;left:5px;bottom:5px;background:rgba(31,29,26,.76);color:#FFFFFF;
+  font-size:10px;font-weight:750;padding:1px 6px;border-radius:999px;line-height:1.45;
+  pointer-events:none;letter-spacing:.01em;
+}
+.dv-gal-arrow{
+  position:absolute;top:50%;transform:translateY(-50%);z-index:3;
+  width:30px;height:30px;border-radius:50%;border:0;
+  background:rgba(255,255,255,.92);color:#1F1D1A;font-size:19px;line-height:1;
+  font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;
+  box-shadow:0 2px 8px rgba(0,0,0,.22);
+}
+.dv-gal-arrow:hover{background:#FFFFFF}
+.dv-gal-arrow.prev{left:8px}
+.dv-gal-arrow.next{right:8px}
+.dv-gal-cnt{
+  position:absolute;right:10px;bottom:10px;z-index:3;
+  background:rgba(31,29,26,.78);color:#FFFFFF;border-radius:999px;
+  padding:2px 9px;font-size:11.5px;font-weight:750;pointer-events:none;
+}
+.dv-thumbs{
+  display:flex;gap:6px;overflow-x:auto;padding:8px 0 2px;scrollbar-width:thin;
+}
+.dv-th{
+  flex:0 0 64px;height:46px;border-radius:8px;overflow:hidden;padding:0;
+  border:2px solid transparent;background:#F7F5F0;cursor:pointer;opacity:.68;
+  transition:opacity .12s,border-color .12s;
+}
+.dv-th:hover,.dv-th.active{opacity:1}
+.dv-th.active{border-color:#1F1D1A}
+.dv-th img{width:100%;height:100%;object-fit:cover;display:block}
+.imm-thumbs{scrollbar-width:thin!important;padding-bottom:2px}
+
 /* Mobile Responsive Shell & Modals */
 @media (max-width: 820px){
   html,body{height:100dvh;overflow:hidden}
