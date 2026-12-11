@@ -247,14 +247,8 @@
       <div class="nv-modal-bg" id="nvNickModal" hidden>
         <div class="nv-modal" role="dialog" aria-modal="true">
           <h3 style="margin:0 0 4px;font-size:18px;font-weight:850">输入你的昵称，一起投票</h3>
-          <div style="font-size:12.5px;color:#57534E;line-height:1.45">不用注册也不用密码，大家就能看见你的名字、投票和留言。</div>
+          <div style="font-size:12.5px;color:#57534E;line-height:1.45">下周末 12/19 到 21 选房，不用注册也不用密码，大家就能看见你的名字、投票和留言。</div>
           <input type="text" class="nv-nick-in" id="nvNickInput" maxlength="20" placeholder="输入名字或昵称（比如 Alex / 小美）">
-          <div style="margin-top:12px;font-size:12px;font-weight:750;color:#57534E">你更想去哪个周末？</div>
-          <div class="nv-date-grid" id="nvNickDates">
-            <button type="button" class="nv-date-btn" data-dp="weekend" aria-pressed="false">这周 12/12到14</button>
-            <button type="button" class="nv-date-btn" data-dp="next_weekend" aria-pressed="true">下周 12/19到21</button>
-            <button type="button" class="nv-date-btn" data-dp="either" aria-pressed="false">两周都行</button>
-          </div>
           <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:16px">
             <button type="button" class="nv-hdr-btn" id="nvNickCancel" style="padding:8px 14px">先随便看看</button>
             <button type="button" class="nv-hdr-btn pri" id="nvNickSave" style="padding:8px 16px">保存并投票</button>
@@ -361,7 +355,7 @@
     if(uBtn){
       if(localUser.nick){
         uBtn.innerHTML = `<span class="nv-dot" style="background:${esc(localUser.color || colorFor(localUser.nick))}"></span><span>${esc(localUser.nick)}</span>`;
-        uBtn.title = "点击修改昵称或出行时间偏好";
+        uBtn.title = "点击修改昵称";
       } else {
         uBtn.textContent = "👤 输入昵称";
         uBtn.title = "输入昵称后即可与朋友同步投票";
@@ -400,29 +394,12 @@
     if(!body) return;
     updateSyncBadge();
     const users = Object.values(cloudDoc.users || {}).filter(u => u && u.nick);
-    const dpGroups = { weekend: [], next_weekend: [], either: [] };
-    users.forEach(u => {
-      const dp = u.date_pref || "next_weekend";
-      if(dpGroups[dp]) dpGroups[dp].push(u);
-    });
-    const myDp = localUser.nick ? (localUser.date_pref || "next_weekend") : "";
-    const dpMeta = [
-      ["weekend", "这周 12/12到14"],
-      ["next_weekend", "下周 12/19到21"],
-      ["either", "两周都可以"],
-    ];
 
     const peopleHtml = users.length
       ? users.map(u => `<span class="nv-vchip"><span class="nv-dot" style="background:${esc(u.color || colorFor(u.nick))}"></span>${esc(u.nick)}</span>`).join("")
-      : `<span style="font-size:12px;color:#8F8982">还没有人投票，点下方任意日期或卡片上的 👍 成为第 1 个！</span>`;
+      : `<span style="font-size:12px;color:#8F8982">还没有人投票，关掉弹窗给喜欢的房子点 👍 成为第 1 个！</span>`;
 
     const ranked = buildRankedCabins();
-    const filterTabs = `
-      <div style="display:inline-flex;gap:5px">
-        ${[["all","全部"],["weekend","本周末"],["next_weekend","下周末"]].map(([k,lbl]) =>
-          `<button type="button" class="nv-vbtn ${boardFilter===k?"up-on":""}" data-bf="${k}">${lbl}</button>`
-        ).join("")}
-      </div>`;
 
     const rowsHtml = ranked.length
       ? ranked.map(({ meta, st }, i) => `
@@ -444,19 +421,9 @@
       : `<div style="padding:26px 12px;text-align:center;color:#8F8982;font-size:13px;border:1px dashed rgba(31,29,26,.15);border-radius:14px">当前这一栏还没有票数，关掉弹窗给喜欢的房子点一个「👍 想去」吧！</div>`;
 
     body.innerHTML = `
-      <div class="nv-sec-title"><span>1. 出行时间大家更倾向（点击直接投你的时间）</span></div>
-      <div class="nv-poll-grid">
-        ${dpMeta.map(([k, lbl]) => `
-          <button type="button" class="nv-poll-card ${myDp===k?"mine":""}" data-pick-dp="${k}">
-            <div class="nv-poll-top"><span>${lbl}</span><span class="nv-poll-cnt">${dpGroups[k].length} 票</span></div>
-            <div class="nv-voters" style="margin-top:6px">
-              ${dpGroups[k].map(u => `<span class="nv-vchip"><span class="nv-dot" style="background:${esc(u.color || colorFor(u.nick))}"></span>${esc(u.nick)}</span>`).join("") || `<span style="font-size:11px;color:#8F8982">暂无</span>`}
-            </div>
-          </button>`).join("")}
-      </div>
-      <div class="nv-sec-title"><span>2. 已参与的小伙伴 (${users.length} 人)</span></div>
+      <div class="nv-sec-title"><span>1. 已参与的小伙伴 (${users.length} 人) · 下周末 12/19 到 21</span></div>
       <div class="nv-voters" style="margin-bottom:16px">${peopleHtml}</div>
-      <div class="nv-sec-title"><span>3. 小木屋实时票数排行 (点击可直接看大图)</span>${filterTabs}</div>
+      <div class="nv-sec-title"><span>2. 小木屋实时票数排行 (点击可直接看大图)</span></div>
       <div>${rowsHtml}</div>
     `;
 
@@ -488,11 +455,8 @@
   function copyLeaderboardSummary(){
     const users = Object.values(cloudDoc.users || {}).filter(u => u && u.nick);
     const ranked = buildRankedCabins().slice(0, 6);
-    const dpCnt = { weekend: 0, next_weekend: 0, either: 0 };
-    users.forEach(u => { const d = u.date_pref || "next_weekend"; if(dpCnt[d] != null) dpCnt[d]++; });
     const lines = [
-      "🏡 北加 12 月小木屋投票结果",
-      `时间偏好：这周 ${dpCnt.weekend} 票 · 下周 ${dpCnt.next_weekend} 票 · 都行 ${dpCnt.either} 票`,
+      "🏡 北加小木屋投票结果（下周末 12/19 到 21）",
       "",
     ];
     ranked.forEach(({ meta, st }, idx) => {
