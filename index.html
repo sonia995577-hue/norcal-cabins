@@ -303,6 +303,9 @@
   @media (max-width: 720px) {
     .seg button { padding: 0 9px; font-size: 12px; }
   }
+  @media (max-width: 520px) {
+    .wx-grid { grid-template-columns: minmax(0, 1fr); }
+  }
 </style>
 </head>
 <body>
@@ -668,7 +671,9 @@ function updateHeader() {
   else { pill.textContent = "离线暂存"; pill.className = "sync-pill off"; }
 
   const nudge = document.getElementById("nudge");
-  nudge.hidden = Boolean(localUser.nick || localUser.dismissed_nudge || view === "guide");
+  const hideNudge = Boolean(localUser.nick || localUser.dismissed_nudge || view === "guide");
+  nudge.hidden = hideNudge;
+  nudge.style.display = hideNudge ? "none" : "";
   const dbar = document.querySelector(".date-bar");
   if (dbar) dbar.style.display = view === "guide" ? "none" : "";
   document.getElementById("tabGrid").classList.toggle("active", view === "grid");
